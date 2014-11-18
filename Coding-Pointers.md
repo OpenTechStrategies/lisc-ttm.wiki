@@ -14,3 +14,5 @@
 The $ symbol is used by many other JS libraries besides jQuery. By using the above you can ensure that there is never a conflict in the usage of $ symbol. 
 
 * Use either jQuery or pure JS selectors on any page. Don't mix them in a single code file which decreases readability
+
+* Don't use keybinding check for responding to 'enter' key press when filling forms. Use the <form> tag instead which automatically binds the enter key to submit action and add a JS handler for the submit event.
