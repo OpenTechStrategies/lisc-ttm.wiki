@@ -1,7 +1,17 @@
-* Add absolute path prefix to all hrefs 
-Eg: `<a href='/login.php'>` instead of `<a href='login.php'>`
+* Add absolute path prefix to all hrefs. This avoids misdirection on inner pages.
+`<a href='/login.php'>` instead of `<a href='login.php'>` when written inside a page whose URL is http://example.org/articles/my-favorite-article
 
 * Include JS only at bottom of HTML page
 
 * Do not write inline JS for click handlers
+
+* Use [Immediately Invoked Function Expression](http://en.wikipedia.org/wiki/Immediately-invoked_function_expression) for writing jQuery code
+```javascript
+(function($){
+ //your jQuery code here using $
+ })(jQuery)
+```
+The $ symbol is used by many other JS libraries besides jQuery. By using the above you can ensure that there is never a conflict in the usage of $ symbol. 
+
+
 
