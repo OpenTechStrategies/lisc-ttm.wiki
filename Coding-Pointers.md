@@ -13,5 +13,4 @@
 ```
 The $ symbol is used by many other JS libraries besides jQuery. By using the above you can ensure that there is never a conflict in the usage of $ symbol. 
 
-
-
+* Use either jQuery or pure JS selectors on any page. Don't mix them in a single code file which decreases readability
