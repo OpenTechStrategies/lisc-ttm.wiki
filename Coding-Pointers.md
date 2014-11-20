@@ -1,7 +1,8 @@
-* Add absolute path prefix to all hrefs. This avoids misdirection on inner pages.
-`<a href='/login.php'>` instead of `<a href='login.php'>` when written inside a page whose URL is http://example.org/articles/my-favorite-article
+* Use absolute paths for all hrefs in HTML files, to avoid misdirection on inner pages.
 
-    _Question from Karl: Is the right policy to **always** use absolute path prefixes, or is it instead that we should think in every case whether absolute or relative is better?  There are cases where a relative path is appropriate, for example certain references that are similar between sub-sites, e.g., "header.php" is meaningful within every sub-site, and is different from "/header.php".  I think maybe the real policy should be "Always choose absolute vs relative path references for a reason -- never make the choice accidentally or unconsciously, and if there is no clear reason to use relative, then use absolute."  Would like to know others' thoughts on this, though._
+    Absolute paths remain valid even if the origin page URL is rewritten.  For example, http://amazon.com/products.php?cat=books is usually mapped to http://amazon.com/products/books, which is the URL that website visitors would see (good for SEO, user-friendly, etc).  Now suppose someone access the page via the long URL, and the page contains an AJAX call: `$.post( 'login.php', {name: 'jrandom, pass: 'password'} )`.   Because it uses a relative path, the call would actually go http://amazon.com/products/books/login.php, which would result in a 404 (because it should have gone to http://amazon.com/login.php instead).  If the AJAX call is written as `$.post( '/login.php', {name: 'jrandom, pass: 'password' } )`, then the request will always go to http://amazon.com/login.php no matter what URL it's coming from.
+
+    Having a uniform policy also means that when we're debugging, we know exactly where to look.
 
 * Include JS only at bottom of HTML page
 
