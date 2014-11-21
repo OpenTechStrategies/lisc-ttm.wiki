@@ -19,3 +19,5 @@ The $ symbol is used by many other JS libraries besides jQuery. By using the abo
 * Use either jQuery or pure JS selectors on any page. Don't mix them in a single code file which decreases readability
 
 * Don't use keybinding check for responding to 'enter' key press when filling forms. Use the `<form>` tag instead which automatically binds the enter key to submit action and add a JS handler for the submit event.
+
+* Remove commented out code. Use version control if you want to restore an older version.
