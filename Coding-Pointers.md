@@ -28,6 +28,7 @@ The $ symbol is used by many other JS libraries besides jQuery. By using the abo
 
         (QUESTION: Would it be better for DB table and column names to use "_" instead of "-",
         since in some contexts SQL treats "-" specially and extra quoting would be required?  -Karl)
+        ah yes, that should be our approach :)
 
 * Don't commit experimental code with debugging output. This makes it difficult to understand if the code is intended to be this way or was it accidentally committed. Review all code before committing. Use a third party application like [http://www.sourcetreeapp.com/](Source Tree (free)) outside of your IDE to review code.
 
