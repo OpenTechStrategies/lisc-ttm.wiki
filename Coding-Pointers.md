@@ -23,3 +23,5 @@ The $ symbol is used by many other JS libraries besides jQuery. By using the abo
 * Remove commented out code. Use version control if you want to restore an older version.
 
 * Git branch names should be all lower case with words separated by '-' . This spares confusion when working with multiple branches.
+
+* DB Table names and column names should also follow the same guideline as git branch names
