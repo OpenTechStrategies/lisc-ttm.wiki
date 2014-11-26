@@ -37,6 +37,7 @@ The $ symbol is used by many other JS libraries besides jQuery. By using the abo
         do a review before committing -- that makes total sense.  I'm just not quite sure
         I understand the specific recommendation in the last sentence.  -Karl)
 
+        (Because we tend to overlook the changes when in the comfort of the IDE. A third party app forces me to look carefully line by line because there's no automatic syntax highlighting. Second being the sheer flexibility to work with the code changes. Eg: Sourcetree app provides a lot of goodies when reviewing/committing. Git Diff is also fine, the idea was to just use something that forces you to look line by line) 
 * Code in the language of the domain. 
 ```php
 class TRP { const ACCESS_SITE_ID = 6; } 
@@ -44,3 +45,4 @@ if($site_allowed === TRP::ACCESS_SITE_ID){ //authenticated }
 ``` 
         (QUESTION: Not sure what "code in the language of the domain" means here
         -- what are you trying to say?  -Karl)
+        (http://books.google.co.in/books?id=sS7aPtrUuw4C&lpg=PP1&pg=PA22#v=onepage&q=Code%20in%20the%20language%20of%20the%20domain&f=false page 22 would make this very clear)
