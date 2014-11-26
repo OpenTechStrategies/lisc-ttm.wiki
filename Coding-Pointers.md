@@ -27,3 +27,9 @@ The $ symbol is used by many other JS libraries besides jQuery. By using the abo
 * DB Table names and column names should also follow the same guideline as git branch names
 
 * Don't commit experimental code with debugging output. This makes it difficult to understand if the code is intended to be this way or was it accidentally committed. Review all code before committing. Use a third party application like [http://www.sourcetreeapp.com/](Source Tree (free)) outside of your IDE to review code. 
+
+* Code in the language of the domain. 
+```php
+class TRP { const ACCESS_SITE_ID = 6; } 
+if($site_allowed === TRP::ACCESS_SITE_ID){ //authenticated }
+``` 
