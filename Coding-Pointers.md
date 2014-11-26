@@ -24,12 +24,23 @@ The $ symbol is used by many other JS libraries besides jQuery. By using the abo
 
 * Git branch names should be all lower case with words separated by '-' . This spares confusion when working with multiple branches.
 
-* DB Table names and column names should also follow the same guideline as git branch names
+* DB Table names and column names should also follow the same guideline as git branch names.
 
-* Don't commit experimental code with debugging output. This makes it difficult to understand if the code is intended to be this way or was it accidentally committed. Review all code before committing. Use a third party application like [http://www.sourcetreeapp.com/](Source Tree (free)) outside of your IDE to review code. 
+        (QUESTION: Would it be better for DB table and column names to use "_" instead of "-",
+        since in some contexts SQL treats "-" specially and extra quoting would be required?  -Karl)
+
+* Don't commit experimental code with debugging output. This makes it difficult to understand if the code is intended to be this way or was it accidentally committed. Review all code before committing. Use a third party application like [http://www.sourcetreeapp.com/](Source Tree (free)) outside of your IDE to review code.
+
+        (QUESTION: Why the recommendation to use a third-party app outside of one's IDE
+        to review code?  I just use `git diff`, personally, but most IDEs include review
+        functionality anyway.  In other words, I understand the general recommendation to
+        do a review before committing -- that makes total sense.  I'm just not quite sure
+        I understand the specific recommendation in the last sentence.  -Karl)
 
 * Code in the language of the domain. 
 ```php
 class TRP { const ACCESS_SITE_ID = 6; } 
 if($site_allowed === TRP::ACCESS_SITE_ID){ //authenticated }
 ``` 
+        (QUESTION: Not sure what "code in the language of the domain" means here
+        -- what are you trying to say?  -Karl)
