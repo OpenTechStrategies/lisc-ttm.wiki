@@ -21,3 +21,5 @@ The $ symbol is used by many other JS libraries besides jQuery. By using the abo
 * Don't use keybinding check for responding to 'enter' key press when filling forms. Use the `<form>` tag instead which automatically binds the enter key to submit action and add a JS handler for the submit event.
 
 * Remove commented out code. Use version control if you want to restore an older version.
+
+* Git branch names should be all lower case with words separated by '-' . This spares confusion when working with multiple branches.
