@@ -26,15 +26,8 @@ The $ symbol is used by many other JS libraries besides jQuery. By using the abo
 
 * DB Table names and column names should also be lower case with words separated by '_'
 
-* Don't commit experimental code with debugging output. This makes it difficult to understand if the code is intended to be this way or was it accidentally committed. Review all code before committing. Use a third party application like [http://www.sourcetreeapp.com/](Source Tree (free)) outside of your IDE to review code.
-
-        (QUESTION: Why the recommendation to use a third-party app outside of one's IDE
-        to review code?  I just use `git diff`, personally, but most IDEs include review
-        functionality anyway.  In other words, I understand the general recommendation to
-        do a review before committing -- that makes total sense.  I'm just not quite sure
-        I understand the specific recommendation in the last sentence.  -Karl)
-
-        (Because we tend to overlook the changes when in the comfort of the IDE. A third party app forces me to look carefully line by line because there's no automatic syntax highlighting. Second being the sheer flexibility to work with the code changes. Eg: Sourcetree app provides a lot of goodies when reviewing/committing. Git Diff is also fine, the idea was to just use something that forces you to look line by line) 
+* Don't commit experimental code with debugging output. This makes it difficult to understand if the code is intended to be this way or was it accidentally committed. Review all changes before committing, using `git diff` or a dedicated code review tool.
+ 
 * Code in the language of the domain. 
 ```php
 class TRP { const ACCESS_SITE_ID = 6; } 
