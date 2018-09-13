@@ -114,7 +114,9 @@ I feel having the whole process fail and give an error message is appropriate. A
 
 ********************************************************
 
-## [Issue #224 - Change the format of survey forms](https://github.com/OpenTechStrategies/lisc-ttm/issues/224) (Priority Level: 1)
+## Change the format of survey forms (Priority Level: 1)
+
+[Issue #224 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/224)
 
 ### Status: Waiting for Enlace Response
 
