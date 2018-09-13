@@ -3,15 +3,15 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 # Table of Contents
 
    * [In Staging](#in-staging)
-      * [<a href="https://github.com/OpenTechStrategies/lisc-ttm/issues/218">Issue #218 - Hiding past data</a> (Priority Level: 1)](#issue-218---hiding-past-data-priority-level-1)
-      * [<a href="https://github.com/OpenTechStrategies/lisc-ttm/issues/219">Issue #219 - Intake association</a> (Priority Level: 1)](#issue-219---intake-association-priority-level-1)
-      * [<a href="https://github.com/OpenTechStrategies/lisc-ttm/issues/220">Issue #220 - Identify missing attendance in report</a> (Priority Level: 1)](#issue-220---identify-missing-attendance-in-report-priority-level-1)
-      * [<a href="https://github.com/OpenTechStrategies/lisc-ttm/issues/221">Issue #221 - Fourth tier, Data entry point for survey responses</a> (Priority Level: 1)](#issue-221---fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
-      * [<a href="https://github.com/OpenTechStrategies/lisc-ttm/issues/222">Issue #222 - Sessions have their own Days of week and Daily Start and End hours</a> (Priority Level: 1)](#issue-222---sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
-      * [<a href="https://github.com/OpenTechStrategies/lisc-ttm/issues/223">Issue #223 - Fix Adding New Institutions</a> (Priority Level: 1)](#issue-223---fix-adding-new-institutions-priority-level-1)
+      * [Hiding past data (Priority Level: 1)](hiding-past-data-priority-level-1)
+      * [Intake association (Priority Level: 1)](intake-association-priority-level-1)
+      * [Identify missing attendance in report (Priority Level: 1)](identify-missing-attendance-in-report-priority-level-1)
+      * [Fourth tier, Data entry point for survey responses (Priority Level: 1)](fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
+      * [Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)](sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
+      * [Fix Adding New Institutions (Priority Level: 1)](fix-adding-new-institutions-priority-level-1)
    * [In Progress](#in-progress)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
-      * [<a href="https://github.com/OpenTechStrategies/lisc-ttm/issues/224">Issue #224 - Change the format of survey forms</a> (Priority Level: 1)](#issue-224---change-the-format-of-survey-forms-priority-level-1)
+      * [Change the format of survey forms (Priority Level: 1)](change-the-format-of-survey-forms-priority-level-1)
    * [Not yet started](#not-yet-started)
       * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
       * [Locking down attendance for the previous month after the 15th of the month has passed](#locking-down-attendance-for-the-previous-month-after-the-15th-of-the-month-has-passed)
@@ -42,37 +42,49 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 *******************************************************
 
-## [Issue #218 - Hiding past data](https://github.com/OpenTechStrategies/lisc-ttm/issues/218) (Priority Level: 1)
+## Hiding past data (Priority Level: 1)
+
+[Issue #218 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/218)
 
 ### Status: In Staging
 
 ********************************************************
 
-## [Issue #219 - Intake association](https://github.com/OpenTechStrategies/lisc-ttm/issues/219) (Priority Level: 1)
+## Intake association (Priority Level: 1)
+
+[Issue #219 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/219)
 
 ### Status: In Staging
 
 ********************************************************
 
-## [Issue #220 - Identify missing attendance in report](https://github.com/OpenTechStrategies/lisc-ttm/issues/220) (Priority Level: 1)
+## Identify missing attendance in report (Priority Level: 1)
+
+[Issue #220 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/220)
 
 ### Status: In Staging
 
 ********************************************************
 
-## [Issue #221 - Fourth tier, Data entry point for survey responses](https://github.com/OpenTechStrategies/lisc-ttm/issues/221) (Priority Level: 1)
+## Fourth tier, Data entry point for survey responses (Priority Level: 1)
+
+[Issue #221 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/221)
 
 ### Status: In Staging
 
 ********************************************************
 
-## [Issue #222 - Sessions have their own Days of week and Daily Start and End hours](https://github.com/OpenTechStrategies/lisc-ttm/issues/222) (Priority Level: 1)
+## Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)
+
+[Issue #222 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/222)
 
 ### Status: In Staging
 
 ********************************************************
 
-## [Issue #223 - Fix Adding New Institutions](https://github.com/OpenTechStrategies/lisc-ttm/issues/223) (Priority Level: 1)
+## Fix Adding New Institutions (Priority Level: 1)
+
+[Issue #223 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/223)
 
 ### Status: In Staging
 
@@ -136,6 +148,10 @@ Currently thinking six weeks.  Produce error if not within time.
 
 Could the save draft be a "floating" button that follows user on the right hand side of the screen?  There would be no point in having users scroll to the bottom to save a draft. Leaving the submit survey at the bottom as it is is fine. We would not want data entry users to create and leave multiple surveys as drafts.  Could we highlight drafts as yellow to further coax entry staff to complete it?*
 
+Developer Notes:
+
+Highlight the yellow on the left column of the participant page.
+
 ********************************************************
 
 ## Giving admins the ability to override all the above
@@ -149,6 +165,10 @@ By all of above, we mean:
 * Locking down attendance for the previous month after the 15th of the month has passed
 * Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft
 
+Developer Notes:
+
+We'll disallow by default, and reenable for admins.
+
 
 ********************************************************
 
@@ -159,6 +179,10 @@ By all of above, we mean:
 ### Notes:
 
 If this date is displayed we would want to the date administered to be the main focus and have enter date be a subscript type date. I would want to ensure that partner staff would need to see this date. If it is only for data managing purposes we could track and only display to admins or within data exports.
+
+Developer Notes:
+
+For now, show both dates on the participant page for everyone
 
 ********************************************************
 
