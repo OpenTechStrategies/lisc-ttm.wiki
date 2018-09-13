@@ -1,12 +1,44 @@
 This is a tracking document for the second phase of work commissioned by Enlace for 2018.  Will be deleted when work is finished.
 
-# In Progress
+# In Staging
 
 *******************************************************
 
 ## [Issue #218 - Hiding past data](https://github.com/OpenTechStrategies/lisc-ttm/issues/218) (Priority Level: 1)
 
 ### Status: In Staging
+
+********************************************************
+
+## [Issue #219 - Intake association](https://github.com/OpenTechStrategies/lisc-ttm/issues/219) (Priority Level: 1)
+
+### Status: In Staging
+
+********************************************************
+
+## [Issue #220 - Identify missing attendance in report](https://github.com/OpenTechStrategies/lisc-ttm/issues/220) (Priority Level: 1)
+
+### Status: In Staging
+
+********************************************************
+
+## [Issue #221 - Fourth tier, Data entry point for survey responses](https://github.com/OpenTechStrategies/lisc-ttm/issues/221) (Priority Level: 1)
+
+### Status: In Staging
+
+********************************************************
+
+## [Issue #222 - Sessions have their own Days of week and Daily Start and End hours](https://github.com/OpenTechStrategies/lisc-ttm/issues/222) (Priority Level: 1)
+
+### Status: In Staging
+
+********************************************************
+
+## [Issue #223 - Fix Adding New Institutions](https://github.com/OpenTechStrategies/lisc-ttm/issues/223) (Priority Level: 1)
+
+### Status: In Staging
+
+# In Progress
 
 ********************************************************
 
@@ -32,9 +64,79 @@ I feel having the whole process fail and give an error message is appropriate. A
 
 ********************************************************
 
+## [Issue #224 - Change the format of survey forms](https://github.com/OpenTechStrategies/lisc-ttm/issues/224) (Priority Level: 1)
+
+### Status: Waiting for Enlace Response
+
+Currently waiting for new PDFs of current questionaires
+
+********************************************************
+
+# Not yet started
+
+## Force survey administer date to be within a given time window of current date
+
+### Status: Not yet started
+
+### Notes:
+
+Currently thinking six weeks.  Produce error if not within time.
+
+********************************************************
+
+## Locking down attendance for the previous month after the 15th of the month has passed
+
+### Status: Not yet started
+
+********************************************************
+
+## Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft
+
+### Status: Not yet started
+
+### Notes:
+
+Could the save draft be a "floating" button that follows user on the right hand side of the screen?  There would be no point in having users scroll to the bottom to save a draft. Leaving the submit survey at the bottom as it is is fine. We would not want data entry users to create and leave multiple surveys as drafts.  Could we highlight drafts as yellow to further coax entry staff to complete it?*
+
+********************************************************
+
+## Giving admins the ability to override all the above
+
+### Status: Not yet started
+
+Notes:
+
+By all of above, we mean:
+* Administering date within a window of current date
+* Locking down attendance for the previous month after the 15th of the month has passed
+* Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft
+
+
+********************************************************
+
+## Displaying the date a survey was entered into the system
+
+### Status: Not yet started
+
+### Notes:
+
+If this date is displayed we would want to the date administered to be the main focus and have enter date be a subscript type date. I would want to ensure that partner staff would need to see this date. If it is only for data managing purposes we could track and only display to admins or within data exports.
+
+********************************************************
+
+## Adding a date last modified in the system (and displaying it)
+
+### Status: Not yet started
+
+### Notes:
+
+If this date is going to be used to monitor data entry users then there is no point in cluttering what data entry users see. Since date logged within the export is fixed, we can add this date last modified there as well.
+
+********************************************************
+
 ## TTM read and process CSV files of attendance data (Priority Level: 1)
 
-### Status: Waiting for previous issue
+### Status: Waiting for "TTM read and process CSV files of survey data (Priority Level: 1)" above
 
 Once the previous CSV is finished, this should fall quickly
 
@@ -49,55 +151,49 @@ A lot of the questions will be answered when we do the survey data spreadsheet
 
 ********************************************************
 
-## Issue #219 - Intake association (Priority Level: 1)
+## Sessions have their own activies
 
-### Status: In Staging
+### Status: Not yet started
 
-********************************************************
+### Notes:
 
-## Issue #220 - Identify missing attendance in report (Priority Level: 1)
-
-### Status: In Staging
+Same as [Issue #222](https://github.com/OpenTechStrategies/lisc-ttm/issues/222), but for Activies
 
 ********************************************************
 
-## Issue #221 - Fourth tier, Data entry point for survey responses (Priority Level: 1)
+## Change names of core words in UI (Priority Level: 2)
 
-### Status: In Staging
+### Status: Not yet started
 
-********************************************************
+### Notes:
 
-## Issue #222 - Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)
+Change Session to Program, Institution to Organization, Program to "Program Site/Org"
 
-### Status: In Staging
-
-********************************************************
-
-## Issue #223 - Fix Adding New Institutions
-
-### Status: In Staging
+Developer Notes: The database is going to be more out of sync, so we should add an issue to track that the DB should get changed at some point as well.
 
 ********************************************************
 
-## Issue #224 - Change the format of survey forms (Priority Level: 1)
+## Change session name creation dialog (Priority Level: 2)
 
-### Status: Waiting for Enlace Response
+### Status: Not yet started
 
-Currently waiting for new PDFs of current questionaires
+### Notes:
+
+Have a dropdown of: school year vs summer.  Have a dropdown of: which fiscal year - shortcut for naming.  Then have an input box for free form name.  This should be last year through three years form now.  When submitting, the name should be: FY<YEAR> - <School/Summer> - <Name>
+
+Developer notes: We should also have an option to omit those (at the end, so the default is to use them)
 
 ********************************************************
 
 ## Change the format of survey reports (Priority Level: 2)
 
-### Status: Waiting for previous issue
+### Status: Waiting for [Issue #224](https://github.com/OpenTechStrategies/lisc-ttm/issues/224) above
 
 ### Notes:
 Survey reports should match the most up to date survey format
 Technical Notes: There is a missing question in the survey assessment reports and new survey structure will be relected here (PDF copies will be provided)
 
 ********************************************************
-
-# Not yet started
 
 ## Demographics within the intake export (Priority Level: 2)
 
