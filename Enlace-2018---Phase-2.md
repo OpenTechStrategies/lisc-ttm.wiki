@@ -13,9 +13,9 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
+      * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
    * [Not yet started](#not-yet-started)
       * [Locking down attendance for the previous month after the 15th of the month has passed](#locking-down-attendance-for-the-previous-month-after-the-15th-of-the-month-has-passed)
-      * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
       * [Giving admins the ability to override all the above](#giving-admins-the-ability-to-override-all-the-above)
       * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
       * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
@@ -128,13 +128,18 @@ Currently waiting for new PDFs of current questionaires
 
 [Issue #225 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/225)
 
-### Status: Currently Developing
-
-### Notes:
-
-Currently thinking six weeks.  Produce error if not within time.
+### Status: Code Complete
 
 ********************************************************
+
+## Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft
+
+[Issue #226 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/226)
+
+### Status: Currently Developing
+
+********************************************************
+
 # Not yet started
 
 ## Locking down attendance for the previous month after the 15th of the month has passed
@@ -143,23 +148,7 @@ Currently thinking six weeks.  Produce error if not within time.
 
 ********************************************************
 
-## Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft
-
-### Status: Not yet started
-
-### Notes:
-
-Could the save draft be a "floating" button that follows user on the right hand side of the screen?  There would be no point in having users scroll to the bottom to save a draft. Leaving the submit survey at the bottom as it is is fine. We would not want data entry users to create and leave multiple surveys as drafts.  Could we highlight drafts as yellow to further coax entry staff to complete it?*
-
-Developer Notes:
-
-Highlight the yellow on the left column of the participant page.
-
-********************************************************
-
 ## Giving admins the ability to override all the above
-
-### Status: Not yet started
 
 Notes:
 
@@ -171,7 +160,6 @@ By all of above, we mean:
 Developer Notes:
 
 We'll disallow by default, and reenable for admins.
-
 
 ********************************************************
 
