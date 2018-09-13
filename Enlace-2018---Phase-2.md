@@ -1,1 +1,235 @@
 This is a tracking document for the second phase of work commissioned by Enlace for 2018.  Will be deleted when work is finished.
+
+# In Progress
+
+*******************************************************
+
+## Issue #218 - Hiding past data (Priority Level: 1)
+
+### Status: In Staging
+
+********************************************************
+
+## TTM read and process CSV files of survey data (Priority Level: 1)
+
+### Status: Waiting for Enlace reponse
+
+Currently waiting for new csv files.
+
+### Notes:
+
+The TTM Database should successfully read CSV files containing survey data and be able to transfer this data into appropriote places within the TTM database
+Technical Notes: Using identifying information like database ID, Session number, Program number and if it is a pre or post survey the database should be able to receive data in CSV format.
+
+Developer Notes:
+The bulk of the work will be in ensuring the data integrity is good enough that the database will not get into a bad state, as well as messaging to the user about any failures.  As this will allow a different data entry point, we'll also want to make sure that duplicate data isn't accidentally put in if a spreadsheets gets resubmitted.
+
+Initial question for you is how you want failures to be handled.  Options include: failing the whole process with an error message as to what part of the spreadsheet has issues, or adding what the system can and putting out error messages.  A safer option that will add a few hours to the estimate is for the system to generate a table on a webpage that can then be spot reviewed/updated before being submitted to the system.
+
+Enlace response:
+
+I feel having the whole process fail and give an error message is appropriate. A single person, maybe two, will be in charge of this data migration. As far as ensuring that information is not resubmitted maybe that could be another error message and failure. 
+
+********************************************************
+
+## TTM read and process CSV files of attendance data (Priority Level: 1)
+
+### Status: Waiting for previous issue
+
+Once the previous CSV is finished, this should fall quickly
+
+### Notes:
+
+The TTM Databbase should successfully read CSV containing attendance data. This information should then be able to be fed to the database with session and program correctly associated
+Technical Notes: CSV file will have session number and will autmoatically associate to program (entry point will be in program menu). CSV files will also have date and us database ID to associate youth
+
+Developer Notes:
+
+A lot of the questions will be answered when we do the survey data spreadsheet
+
+********************************************************
+
+## Issue #219 - Intake association (Priority Level: 1)
+
+### Status: In Staging
+
+********************************************************
+
+## Issue #220 - Identify missing attendance in report (Priority Level: 1)
+
+### Status: In Staging
+
+********************************************************
+
+## Issue #221 - Fourth tier, Data entry point for survey responses (Priority Level: 1)
+
+### Status: In Staging
+
+********************************************************
+
+## Issue #222 - Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)
+
+### Status: In Staging
+
+********************************************************
+
+## Issue #223 - Fix Adding New Institutions
+
+### Status: In Staging
+
+********************************************************
+
+## Issue #224 - Change the format of survey forms (Priority Level: 1)
+
+### Status: Waiting for Enlace Response
+
+Currently waiting for new PDFs of current questionaires
+
+********************************************************
+
+## Change the format of survey reports (Priority Level: 2)
+
+### Status: Waiting for previous issue
+
+### Notes:
+Survey reports should match the most up to date survey format
+Technical Notes: There is a missing question in the survey assessment reports and new survey structure will be relected here (PDF copies will be provided)
+
+********************************************************
+
+# Not yet started
+
+## Demographics within the intake export (Priority Level: 2)
+
+### Status: Not yet started
+
+### Notes:
+"Demographics are not reported anywhere but the ""new survey"" export. The full demographics should be shown in the intake export as well"
+Technical Notes: Intake export should contain all demographic questions
+
+Developer Notes:
+- The report code is a bit cumbersome, so it may take a little time to untangle how exactly to change it
+
+********************************************************
+
+## Number of surveys used for assessment report (Priority Level: 2)
+### Notes:
+
+On top of percentages and number counts the assessment report should display the number of both intake and impact surveys being used.
+Technical Notes: Assessments report should be able to count and display the number of intake and impact surveys used. This should be displayed at the top of the report with normal black letters.
+
+Developer Notes:
+- Should be a matter of identifying the correct places for the surveys in the database
+
+********************************************************
+
+## Move demograhpics to youth, out of intake survey
+
+### Status: Not yet started
+
+### Notes:
+- also add the ones from the pdf that's attached
+  - from pre survey questions.docx on June 4th, 2018
+
+********************************************************
+
+## Exports should contain date administered and date logged (Priority Level: 2)
+
+### Status: Not yet started
+
+### Notes:
+
+The exports all contain a date logged date. These are useful from a maintanence frame but are less useful when one is trying to run custom reports. Date administered should be a new variable gathered and exported alongisde date logged.
+Technical Notes: Exports should gather and report date administered alongside date logged in exported data sets
+
+Developer Notes:
+- If I recall correctly, this date is not always easily accessible, and we want to evaluate and change all the exports
+
+********************************************************
+
+## Intake and Impact exports with added session and program information  (Priority Level: 2)
+
+### Status: Not yet started
+
+### Notes:
+
+Intake and Impact exports should contain information on what program and session a specific survey is affiliated with
+Technical Notes: Variables such as session name and program name should be included in the intake and impact exports
+
+Developer Notes:
+- Should be a simple extra field in the select statement
+
+********************************************************
+
+## Dropped students and attendance (Priority Level: 2)
+
+### Status: Not yet started
+
+### Notes:
+
+Once a student is marked as dropped, this student's attendance should be (x)ed out.
+Technical Notes: "Site should use the date dropped to eliminate or cross out attendance dates for this youth. These visibily crossed out dates should not be taken into any calculation. Administrative account should have the ability to change the ""date dropped"" date and doing this should."
+
+Developer Notes:
+- When dropping a student, should we delete attendance information, or keep and just ignore?
+- Allow re-enroll - admin only
+
+********************************************************
+
+## Demographics information shown in profile pages (Priority Level: 2)
+
+### Status: Not yet started
+
+### Notes:
+  
+  Demographic information is currently stored in separate locations being youths' profile page or in the new survey export. This demographic information should be shown/stored in the youths' profile page
+Technical Notes: New survey export (within database) contains demographic information. This same information should be displayed in a youth's profile page.
+
+Developer Notes:
+- Demographics are currently part of the intake surveys!  Not part of the youth profile!  Change?
+
+********************************************************
+
+## Age automatically calculated (Priority Level: 3)
+
+### Status: Not yet started
+
+### Notes:
+
+Using the youth's DOB and a date input we should be able to calculate/update the youths' age.
+Technical Notes: Administrative account should have a button where a date (either input or the sites own date) could be used to update age of the youth within the database.
+
+Developer Notes:
+- May be easier to just override the age when dob is available?
+  - Enlace will come back to this one
+
+*******************************************************
+
+## Assessment report dates - figure out where we were and put together a writeup
+
+# Finished
+
+Empty for now
+
+# Removed from project list
+
+********************************************************
+
+## Impact survey association (Priority Level: 1)
+
+### Status: No longer a project
+
+### Notes:
+
+In a similar fashion we should use the date of administration and start date of session when duplicating survey
+Technical Notes: In order to be duplicated, the impact date should fall within 6 months of the session start date.
+
+********************************************************
+
+## Fourth tier, temporary user accounts (Alternative is below) (Priority Level: 1)
+
+### Status: No longer a project
+
+### Notes:
+The TTM database should have temporary accounts that can only fill out surveys. Youth and partners will use these accounts to have youth fill out survey questions at a computer.
+Technical Notes: Creating user accounts that are temporary with limited access to the database. These accounts could either be removed or have passwords changed
