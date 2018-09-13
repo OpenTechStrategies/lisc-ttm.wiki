@@ -4,7 +4,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 *******************************************************
 
-## Issue #218 - Hiding past data (Priority Level: 1)
+## [Issue #218 - Hiding past data](https://github.com/OpenTechStrategies/lisc-ttm/issues/218) (Priority Level: 1)
 
 ### Status: In Staging
 
