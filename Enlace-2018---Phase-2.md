@@ -12,8 +12,8 @@ This is a tracking document for the second phase of work commissioned by Enlace 
    * [In Progress](#in-progress)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
-   * [Not yet started](#not-yet-started)
       * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
+   * [Not yet started](#not-yet-started)
       * [Locking down attendance for the previous month after the 15th of the month has passed](#locking-down-attendance-for-the-previous-month-after-the-15th-of-the-month-has-passed)
       * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
       * [Giving admins the ability to override all the above](#giving-admins-the-ability-to-override-all-the-above)
@@ -124,17 +124,18 @@ Currently waiting for new PDFs of current questionaires
 
 ********************************************************
 
-# Not yet started
-
 ## Force survey administer date to be within a given time window of current date
 
-### Status: Not yet started
+[Issue #225 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/225)
+
+### Status: Currently Developing
 
 ### Notes:
 
 Currently thinking six weeks.  Produce error if not within time.
 
 ********************************************************
+# Not yet started
 
 ## Locking down attendance for the previous month after the 15th of the month has passed
 
