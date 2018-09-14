@@ -14,8 +14,8 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
       * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
-   * [Not yet started](#not-yet-started)
       * [Locking down attendance for the previous month after the 15th of the month has passed](#locking-down-attendance-for-the-previous-month-after-the-15th-of-the-month-has-passed)
+   * [Not yet started](#not-yet-started)
       * [Giving admins the ability to override all the above](#giving-admins-the-ability-to-override-all-the-above)
       * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
       * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
@@ -136,17 +136,19 @@ Currently waiting for new PDFs of current questionaires
 
 [Issue #226 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/226)
 
-### Status: Currently Developing
+### Status: Code Complete
+
+********************************************************
+
+## Locking down attendance for the previous month after the 15th of the month has passed
+
+[Issue #227 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/227)
+
+### Status: In development
 
 ********************************************************
 
 # Not yet started
-
-## Locking down attendance for the previous month after the 15th of the month has passed
-
-### Status: Not yet started
-
-********************************************************
 
 ## Giving admins the ability to override all the above
 
