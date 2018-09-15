@@ -144,13 +144,15 @@ Currently waiting for new PDFs of current questionaires
 
 [Issue #227 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/227)
 
-### Status: In development
+### Status: Code Complete
+
+## Giving admins the ability to override all the above
 
 ********************************************************
 
-# Not yet started
+[Issue #228 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/228)
 
-## Giving admins the ability to override all the above
+### Status: Code Complete
 
 Notes:
 
@@ -164,6 +166,8 @@ Developer Notes:
 We'll disallow by default, and reenable for admins.
 
 ********************************************************
+
+# Not yet started
 
 ## Displaying the date a survey was entered into the system
 
