@@ -20,19 +20,19 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
-   * [Not yet started](#not-yet-started)
-      * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
       * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
-      * [Change the format of survey reports (Priority Level: 2)](#change-the-format-of-survey-reports-priority-level-2)
+   * [Not yet started](#not-yet-started)
+      * [Move demograhpics to youth, out of intake survey](#move-demograhpics-to-youth-out-of-intake-survey)
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
       * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
-      * [Move demograhpics to youth, out of intake survey](#move-demograhpics-to-youth-out-of-intake-survey)
       * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
       * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
       * [Demographics information shown in profile pages (Priority Level: 2)](#demographics-information-shown-in-profile-pages-priority-level-2)
       * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
       * [Assessment report dates - figure out where we were and put together a writeup](#assessment-report-dates---figure-out-where-we-were-and-put-together-a-writeup)
+      * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
+      * [Change the format of survey reports (Priority Level: 2)](#change-the-format-of-survey-reports-priority-level-2)
       * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
@@ -189,46 +189,15 @@ Currently waiting for new PDFs of current questionaires
 
 ********************************************************
 
-# Not yet started
-
-## TTM read and process CSV files of attendance data (Priority Level: 1)
-
-### Status: Waiting for "TTM read and process CSV files of survey data (Priority Level: 1)" above
-
-Once the previous CSV is finished, this should fall quickly
-
-### Notes:
-
-The TTM Databbase should successfully read CSV containing attendance data. This information should then be able to be fed to the database with session and program correctly associated
-Technical Notes: CSV file will have session number and will autmoatically associate to program (entry point will be in program menu). CSV files will also have date and us database ID to associate youth
-
-Developer Notes:
-
-A lot of the questions will be answered when we do the survey data spreadsheet
-
-********************************************************
-
 ## Change session name creation dialog (Priority Level: 2)
 
-### Status: Not yet started
+[Issue #231 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/231)
 
-### Notes:
-
-Have a dropdown of: school year vs summer.  Have a dropdown of: which fiscal year - shortcut for naming.  Then have an input box for free form name.  This should be last year through three years form now.  When submitting, the name should be: FY<YEAR> - <School/Summer> - <Name>
-
-Developer notes: We should also have an option to omit those (at the end, so the default is to use them)
+### Status: In Progress
 
 ********************************************************
 
-## Change the format of survey reports (Priority Level: 2)
-
-### Status: Waiting for [Issue #224](https://github.com/OpenTechStrategies/lisc-ttm/issues/224) above
-
-### Notes:
-Survey reports should match the most up to date survey format
-Technical Notes: There is a missing question in the survey assessment reports and new survey structure will be relected here (PDF copies will be provided)
-
-********************************************************
+# Not yet started
 
 ## Move demograhpics to youth, out of intake survey
 
@@ -339,6 +308,33 @@ Developer Notes:
 ## Assessment report dates - figure out where we were and put together a writeup
 
 *******************************************************
+
+## TTM read and process CSV files of attendance data (Priority Level: 1)
+
+### Status: Waiting for "TTM read and process CSV files of survey data (Priority Level: 1)" above
+
+Once the previous CSV is finished, this should fall quickly
+
+### Notes:
+
+The TTM Databbase should successfully read CSV containing attendance data. This information should then be able to be fed to the database with session and program correctly associated
+Technical Notes: CSV file will have session number and will autmoatically associate to program (entry point will be in program menu). CSV files will also have date and us database ID to associate youth
+
+Developer Notes:
+
+A lot of the questions will be answered when we do the survey data spreadsheet
+
+********************************************************
+
+## Change the format of survey reports (Priority Level: 2)
+
+### Status: Waiting for [Issue #224](https://github.com/OpenTechStrategies/lisc-ttm/issues/224) above
+
+### Notes:
+Survey reports should match the most up to date survey format
+Technical Notes: There is a missing question in the survey assessment reports and new survey structure will be relected here (PDF copies will be provided)
+
+********************************************************
 
 ## Change names of core words in UI (Priority Level: 2)
 
