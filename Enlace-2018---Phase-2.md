@@ -21,8 +21,8 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
+      * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
    * [Not yet started](#not-yet-started)
-      * [Move demograhpics to youth, out of intake survey](#move-demograhpics-to-youth-out-of-intake-survey)
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
       * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
       * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
@@ -197,7 +197,7 @@ Currently waiting for new PDFs of current questionaires
 
 ********************************************************
 
-## Move demograhpics to youth, out of intake survey
+## Move demographics to youth, out of intake survey
 
 [Issue #232 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/232)
 
