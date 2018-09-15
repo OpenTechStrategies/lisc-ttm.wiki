@@ -197,17 +197,15 @@ Currently waiting for new PDFs of current questionaires
 
 ********************************************************
 
-# Not yet started
-
 ## Move demograhpics to youth, out of intake survey
 
-### Status: Not yet started
+[Issue #232 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/232)
 
-### Notes:
-- also add the ones from the pdf that's attached
-  - from pre survey questions.docx on June 4th, 2018
+### Status: In Development
 
 ********************************************************
+
+# Not yet started
 
 ## Demographics within the intake export (Priority Level: 2)
 
