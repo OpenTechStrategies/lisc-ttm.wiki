@@ -123,17 +123,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ### Status: Code Complete
 
-Notes:
-
-By all of above, we mean:
-* Administering date within a window of current date
-* Locking down attendance for the previous month after the 15th of the month has passed
-* Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft
-
-Developer Notes:
-
-We'll disallow by default, and reenable for admins.
-
 ********************************************************
 
 # In Progress
