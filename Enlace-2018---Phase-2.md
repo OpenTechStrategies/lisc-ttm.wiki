@@ -15,10 +15,10 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Locking down attendance for the previous month after the 15th of the month has passed](#locking-down-attendance-for-the-previous-month-after-the-15th-of-the-month-has-passed)
       * [Giving admins the ability to override all the above](#giving-admins-the-ability-to-override-all-the-above)
       * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
+      * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
    * [In Progress](#in-progress)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
-      * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
    * [Not yet started](#not-yet-started)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
@@ -133,6 +133,14 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ********************************************************
 
+## Adding a date last modified in the system (and displaying it)
+
+[Issue #230 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/230)
+
+### Status: Code Complete
+
+********************************************************
+
 # In Progress
 
 ********************************************************
@@ -166,14 +174,6 @@ I feel having the whole process fail and give an error message is appropriate. A
 ### Status: Waiting for Enlace Response
 
 Currently waiting for new PDFs of current questionaires
-
-********************************************************
-
-## Adding a date last modified in the system (and displaying it)
-
-[Issue #230 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/230)
-
-### Status: In Progress
 
 ********************************************************
 
