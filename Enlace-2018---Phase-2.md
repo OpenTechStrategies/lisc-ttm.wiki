@@ -9,13 +9,14 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Fourth tier, Data entry point for survey responses (Priority Level: 1)](#fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
       * [Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)](#sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
       * [Fix Adding New Institutions (Priority Level: 1)](#fix-adding-new-institutions-priority-level-1)
-   * [In Progress](#in-progress)
-      * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
-      * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
+   * [Code Complete](#code-complete)
       * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
       * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
       * [Locking down attendance for the previous month after the 15th of the month has passed](#locking-down-attendance-for-the-previous-month-after-the-15th-of-the-month-has-passed)
       * [Giving admins the ability to override all the above](#giving-admins-the-ability-to-override-all-the-above)
+   * [In Progress](#in-progress)
+      * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
+      * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
    * [Not yet started](#not-yet-started)
       * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
       * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
@@ -88,39 +89,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ### Status: In Staging
 
-# In Progress
-
-********************************************************
-
-## TTM read and process CSV files of survey data (Priority Level: 1)
-
-### Status: Waiting for Enlace reponse
-
-Currently waiting for new csv files.
-
-### Notes:
-
-The TTM Database should successfully read CSV files containing survey data and be able to transfer this data into appropriote places within the TTM database
-Technical Notes: Using identifying information like database ID, Session number, Program number and if it is a pre or post survey the database should be able to receive data in CSV format.
-
-Developer Notes:
-The bulk of the work will be in ensuring the data integrity is good enough that the database will not get into a bad state, as well as messaging to the user about any failures.  As this will allow a different data entry point, we'll also want to make sure that duplicate data isn't accidentally put in if a spreadsheets gets resubmitted.
-
-Initial question for you is how you want failures to be handled.  Options include: failing the whole process with an error message as to what part of the spreadsheet has issues, or adding what the system can and putting out error messages.  A safer option that will add a few hours to the estimate is for the system to generate a table on a webpage that can then be spot reviewed/updated before being submitted to the system.
-
-Enlace response:
-
-I feel having the whole process fail and give an error message is appropriate. A single person, maybe two, will be in charge of this data migration. As far as ensuring that information is not resubmitted maybe that could be another error message and failure. 
-
-********************************************************
-
-## Change the format of survey forms (Priority Level: 1)
-
-[Issue #224 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/224)
-
-### Status: Waiting for Enlace Response
-
-Currently waiting for new PDFs of current questionaires
+# Code Complete
 
 ********************************************************
 
@@ -166,6 +135,41 @@ Developer Notes:
 We'll disallow by default, and reenable for admins.
 
 ********************************************************
+
+# In Progress
+
+********************************************************
+
+## TTM read and process CSV files of survey data (Priority Level: 1)
+
+### Status: Waiting for Enlace reponse
+
+Currently waiting for new csv files.
+
+### Notes:
+
+The TTM Database should successfully read CSV files containing survey data and be able to transfer this data into appropriote places within the TTM database
+Technical Notes: Using identifying information like database ID, Session number, Program number and if it is a pre or post survey the database should be able to receive data in CSV format.
+
+Developer Notes:
+The bulk of the work will be in ensuring the data integrity is good enough that the database will not get into a bad state, as well as messaging to the user about any failures.  As this will allow a different data entry point, we'll also want to make sure that duplicate data isn't accidentally put in if a spreadsheets gets resubmitted.
+
+Initial question for you is how you want failures to be handled.  Options include: failing the whole process with an error message as to what part of the spreadsheet has issues, or adding what the system can and putting out error messages.  A safer option that will add a few hours to the estimate is for the system to generate a table on a webpage that can then be spot reviewed/updated before being submitted to the system.
+
+Enlace response:
+
+I feel having the whole process fail and give an error message is appropriate. A single person, maybe two, will be in charge of this data migration. As far as ensuring that information is not resubmitted maybe that could be another error message and failure. 
+
+********************************************************
+
+## Change the format of survey forms (Priority Level: 1)
+
+[Issue #224 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/224)
+
+### Status: Waiting for Enlace Response
+
+Currently waiting for new PDFs of current questionaires
+
 
 # Not yet started
 
