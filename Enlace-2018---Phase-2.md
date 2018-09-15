@@ -19,10 +19,9 @@ This is a tracking document for the second phase of work commissioned by Enlace 
    * [In Progress](#in-progress)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
+      * [Sessions have their own activies](#sessions-have-their-own-activies)
    * [Not yet started](#not-yet-started)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
-      * [Sessions have their own activies](#sessions-have-their-own-activies)
-      * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
       * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
       * [Change the format of survey reports (Priority Level: 2)](#change-the-format-of-survey-reports-priority-level-2)
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
@@ -34,6 +33,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Demographics information shown in profile pages (Priority Level: 2)](#demographics-information-shown-in-profile-pages-priority-level-2)
       * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
       * [Assessment report dates - figure out where we were and put together a writeup](#assessment-report-dates---figure-out-where-we-were-and-put-together-a-writeup)
+      * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
       * [Impact survey association (Priority Level: 1)](#impact-survey-association-priority-level-1)
@@ -167,6 +167,18 @@ I feel having the whole process fail and give an error message is appropriate. A
 
 ********************************************************
 
+## Sessions have their own activies
+
+### Status: Waiting for Enlace Response
+
+### Notes:
+
+Same as [Issue #222](https://github.com/OpenTechStrategies/lisc-ttm/issues/222), but for Activies
+
+Question for enlace: For the Activities in the program, and moving them to the session.  I noticed that this data isn't actually used anywhere in the system outside of that screen when looking at program information.  I can make the change with no issue, but I wanted to double check that it would be useful if ttm doesn't actually display or use it anywhere.  
+
+********************************************************
+
 ## Change the format of survey forms (Priority Level: 1)
 
 [Issue #224 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/224)
@@ -193,28 +205,6 @@ Technical Notes: CSV file will have session number and will autmoatically associ
 Developer Notes:
 
 A lot of the questions will be answered when we do the survey data spreadsheet
-
-********************************************************
-
-## Sessions have their own activies
-
-### Status: Not yet started
-
-### Notes:
-
-Same as [Issue #222](https://github.com/OpenTechStrategies/lisc-ttm/issues/222), but for Activies
-
-********************************************************
-
-## Change names of core words in UI (Priority Level: 2)
-
-### Status: Not yet started
-
-### Notes:
-
-Change Session to Program, Institution to Organization, Program to "Program Site/Org"
-
-Developer Notes: The database is going to be more out of sync, so we should add an issue to track that the DB should get changed at some point as well.
 
 ********************************************************
 
@@ -344,9 +334,23 @@ Developer Notes:
 - May be easier to just override the age when dob is available?
   - Enlace will come back to this one
 
-*******************************************************
+********************************************************
 
 ## Assessment report dates - figure out where we were and put together a writeup
+
+*******************************************************
+
+## Change names of core words in UI (Priority Level: 2)
+
+### Status: Not yet started
+
+### Notes:
+
+Change Session to Program, Institution to Organization, Program to "Program Site/Org"
+
+Developer Notes: The database is going to be more out of sync, so we should add an issue to track that the DB should get changed at some point as well.
+
+We should do this last so that there is less chance for merge conflicts in the case that we don't get it done.
 
 # Finished
 
