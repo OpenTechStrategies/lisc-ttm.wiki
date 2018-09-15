@@ -16,11 +16,11 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Giving admins the ability to override all the above](#giving-admins-the-ability-to-override-all-the-above)
       * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
       * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
+      * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
    * [In Progress](#in-progress)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
-      * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
    * [Not yet started](#not-yet-started)
       * [Move demograhpics to youth, out of intake survey](#move-demograhpics-to-youth-out-of-intake-survey)
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
@@ -141,6 +141,14 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ********************************************************
 
+## Change session name creation dialog (Priority Level: 2)
+
+[Issue #231 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/231)
+
+### Status: Code Complete
+
+********************************************************
+
 # In Progress
 
 ********************************************************
@@ -186,14 +194,6 @@ Question for enlace: For the Activities in the program, and moving them to the s
 ### Status: Waiting for Enlace Response
 
 Currently waiting for new PDFs of current questionaires
-
-********************************************************
-
-## Change session name creation dialog (Priority Level: 2)
-
-[Issue #231 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/231)
-
-### Status: In Progress
 
 ********************************************************
 
