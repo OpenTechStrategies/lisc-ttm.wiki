@@ -230,6 +230,16 @@ Technical Notes: There is a missing question in the survey assessment reports an
 
 ********************************************************
 
+## Move demograhpics to youth, out of intake survey
+
+### Status: Not yet started
+
+### Notes:
+- also add the ones from the pdf that's attached
+  - from pre survey questions.docx on June 4th, 2018
+
+********************************************************
+
 ## Demographics within the intake export (Priority Level: 2)
 
 ### Status: Not yet started
@@ -251,16 +261,6 @@ Technical Notes: Assessments report should be able to count and display the numb
 
 Developer Notes:
 - Should be a matter of identifying the correct places for the surveys in the database
-
-********************************************************
-
-## Move demograhpics to youth, out of intake survey
-
-### Status: Not yet started
-
-### Notes:
-- also add the ones from the pdf that's attached
-  - from pre survey questions.docx on June 4th, 2018
 
 ********************************************************
 
