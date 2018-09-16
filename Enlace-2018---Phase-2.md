@@ -17,18 +17,17 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
       * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
       * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
+      * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
    * [In Progress](#in-progress)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
-      * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
    * [Not yet started](#not-yet-started)
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
       * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
       * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
       * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
-      * [Demographics information shown in profile pages (Priority Level: 2)](#demographics-information-shown-in-profile-pages-priority-level-2)
       * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
       * [Assessment report dates - figure out where we were and put together a writeup](#assessment-report-dates---figure-out-where-we-were-and-put-together-a-writeup)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
@@ -36,6 +35,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
+      * [Demographics information shown in profile pages (Priority Level: 2)](#demographics-information-shown-in-profile-pages-priority-level-2)
       * [Impact survey association (Priority Level: 1)](#impact-survey-association-priority-level-1)
       * [Fourth tier, temporary user accounts (Alternative is below) (Priority Level: 1)](#fourth-tier-temporary-user-accounts-alternative-is-below-priority-level-1)
 
@@ -149,6 +149,14 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ********************************************************
 
+## Move demographics to youth, out of intake survey
+
+[Issue #232 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/232)
+
+### Status: Code Complete
+
+********************************************************
+
 # In Progress
 
 ********************************************************
@@ -194,14 +202,6 @@ Question for enlace: For the Activities in the program, and moving them to the s
 ### Status: Waiting for Enlace Response
 
 Currently waiting for new PDFs of current questionaires
-
-********************************************************
-
-## Move demographics to youth, out of intake survey
-
-[Issue #232 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/232)
-
-### Status: In Development
 
 ********************************************************
 
@@ -272,19 +272,6 @@ Developer Notes:
 - When dropping a student, should we delete attendance information, or keep and just ignore?
 - Allow re-enroll - admin only
 
-********************************************************
-
-## Demographics information shown in profile pages (Priority Level: 2)
-
-### Status: Not yet started
-
-### Notes:
-  
-  Demographic information is currently stored in separate locations being youths' profile page or in the new survey export. This demographic information should be shown/stored in the youths' profile page
-Technical Notes: New survey export (within database) contains demographic information. This same information should be displayed in a youth's profile page.
-
-Developer Notes:
-- Demographics are currently part of the intake surveys!  Not part of the youth profile!  Change?
 
 ********************************************************
 
@@ -351,6 +338,22 @@ We should do this last so that there is less chance for merge conflicts in the c
 Empty for now
 
 # Removed from project list
+
+********************************************************
+
+## Demographics information shown in profile pages (Priority Level: 2)
+
+Obviated due to [Issue #232 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/232)
+
+### Status: No longer needed
+
+### Notes:
+  
+  Demographic information is currently stored in separate locations being youths' profile page or in the new survey export. This demographic information should be shown/stored in the youths' profile page
+Technical Notes: New survey export (within database) contains demographic information. This same information should be displayed in a youth's profile page.
+
+Developer Notes:
+- Demographics are currently part of the intake surveys!  Not part of the youth profile!  Change?
 
 ********************************************************
 
