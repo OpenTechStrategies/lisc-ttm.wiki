@@ -22,8 +22,8 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
-   * [Not yet started](#not-yet-started)
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
+   * [Not yet started](#not-yet-started)
       * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
       * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
       * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
@@ -205,20 +205,15 @@ Currently waiting for new PDFs of current questionaires
 
 ********************************************************
 
-# Not yet started
-
 ## Demographics within the intake export (Priority Level: 2)
 
-### Status: Not yet started
+[Issue #224 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/224)
 
-### Notes:
-"Demographics are not reported anywhere but the ""new survey"" export. The full demographics should be shown in the intake export as well"
-Technical Notes: Intake export should contain all demographic questions
-
-Developer Notes:
-- The report code is a bit cumbersome, so it may take a little time to untangle how exactly to change it
+### Status: In Development
 
 ********************************************************
+
+# Not yet started
 
 ## Number of surveys used for assessment report (Priority Level: 2)
 ### Notes:
