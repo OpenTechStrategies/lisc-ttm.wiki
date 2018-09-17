@@ -20,8 +20,8 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
       * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
-   * [In Progress](#in-progress)
       * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
+   * [In Progress](#in-progress)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
@@ -177,13 +177,21 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 ********************************************************
 
+## Exports should contain date administered and date logged (Priority Level: 2)
+
+[Issue #235 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/235)
+
+### Status: Code Complete
+
+********************************************************
+
 # In Progress
 
 ********************************************************
 
-## Exports should contain date administered and date logged (Priority Level: 2)
+## Intake and Impact exports with added session and program information  (Priority Level: 2)
 
-[Issue #235 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/235)
+[Issue #236 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/236)
 
 ### Status: In Development
 
@@ -234,20 +242,6 @@ Currently waiting for new PDFs of current questionaires
 ********************************************************
 
 # Not yet started
-
-## Intake and Impact exports with added session and program information  (Priority Level: 2)
-
-### Status: Not yet started
-
-### Notes:
-
-Intake and Impact exports should contain information on what program and session a specific survey is affiliated with
-Technical Notes: Variables such as session name and program name should be included in the intake and impact exports
-
-Developer Notes:
-- Should be a simple extra field in the select statement
-
-********************************************************
 
 ## Dropped students and attendance (Priority Level: 2)
 
