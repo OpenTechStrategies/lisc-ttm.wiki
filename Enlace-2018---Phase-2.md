@@ -23,8 +23,8 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
-   * [Not yet started](#not-yet-started)
       * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
+   * [Not yet started](#not-yet-started)
       * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
       * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
@@ -169,6 +169,14 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ********************************************************
 
+## Number of surveys used for assessment report (Priority Level: 2)
+
+[Issue #234 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/234)
+
+### Status: In Development
+
+********************************************************
+
 ## TTM read and process CSV files of survey data (Priority Level: 1)
 
 ### Status: Waiting for Enlace reponse
@@ -214,17 +222,6 @@ Currently waiting for new PDFs of current questionaires
 ********************************************************
 
 # Not yet started
-
-## Number of surveys used for assessment report (Priority Level: 2)
-### Notes:
-
-On top of percentages and number counts the assessment report should display the number of both intake and impact surveys being used.
-Technical Notes: Assessments report should be able to count and display the number of intake and impact surveys used. This should be displayed at the top of the report with normal black letters.
-
-Developer Notes:
-- Should be a matter of identifying the correct places for the surveys in the database
-
-********************************************************
 
 ## Exports should contain date administered and date logged (Priority Level: 2)
 
