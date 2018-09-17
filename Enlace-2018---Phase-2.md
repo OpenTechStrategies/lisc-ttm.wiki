@@ -198,16 +198,9 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 ## Dropped students and attendance (Priority Level: 2)
 
+[Issue #237 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/237)
+
 ### Status: In development
-
-### Notes:
-
-Once a student is marked as dropped, this student's attendance should be (x)ed out.
-Technical Notes: "Site should use the date dropped to eliminate or cross out attendance dates for this youth. These visibily crossed out dates should not be taken into any calculation. Administrative account should have the ability to change the ""date dropped"" date and doing this should."
-
-Developer Notes:
-- When dropping a student, should we delete attendance information, or keep and just ignore?
-- Allow re-enroll - admin only
 
 ********************************************************
 
