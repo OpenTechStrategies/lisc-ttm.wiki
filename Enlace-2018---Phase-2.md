@@ -185,15 +185,15 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 ********************************************************
 
-# In Progress
-
-********************************************************
-
 ## Intake and Impact exports with added session and program information  (Priority Level: 2)
 
 [Issue #236 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/236)
 
-### Status: In Development
+### Status: Code Complete
+
+********************************************************
+
+# In Progress
 
 ********************************************************
 
