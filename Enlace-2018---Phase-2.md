@@ -21,11 +21,11 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
       * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
    * [In Progress](#in-progress)
+      * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
    * [Not yet started](#not-yet-started)
-      * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
       * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
       * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
@@ -181,6 +181,14 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 ********************************************************
 
+## Exports should contain date administered and date logged (Priority Level: 2)
+
+[Issue #235 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/235)
+
+### Status: In Development
+
+********************************************************
+
 ## TTM read and process CSV files of survey data (Priority Level: 1)
 
 ### Status: Waiting for Enlace reponse
@@ -226,20 +234,6 @@ Currently waiting for new PDFs of current questionaires
 ********************************************************
 
 # Not yet started
-
-## Exports should contain date administered and date logged (Priority Level: 2)
-
-### Status: Not yet started
-
-### Notes:
-
-The exports all contain a date logged date. These are useful from a maintanence frame but are less useful when one is trying to run custom reports. Date administered should be a new variable gathered and exported alongisde date logged.
-Technical Notes: Exports should gather and report date administered alongside date logged in exported data sets
-
-Developer Notes:
-- If I recall correctly, this date is not always easily accessible, and we want to evaluate and change all the exports
-
-********************************************************
 
 ## Intake and Impact exports with added session and program information  (Priority Level: 2)
 
