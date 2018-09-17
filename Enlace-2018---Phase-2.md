@@ -23,11 +23,12 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
       * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
    * [In Progress](#in-progress)
+      * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
+   * [On Hold Waiting For More Information](#on-hold-waiting-for-more-information)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
    * [Not yet started](#not-yet-started)
-      * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
       * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
       * [Assessment report dates - figure out where we were and put together a writeup](#assessment-report-dates---figure-out-where-we-were-and-put-together-a-writeup)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
@@ -195,6 +196,23 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 # In Progress
 
+## Dropped students and attendance (Priority Level: 2)
+
+### Status: In development
+
+### Notes:
+
+Once a student is marked as dropped, this student's attendance should be (x)ed out.
+Technical Notes: "Site should use the date dropped to eliminate or cross out attendance dates for this youth. These visibily crossed out dates should not be taken into any calculation. Administrative account should have the ability to change the ""date dropped"" date and doing this should."
+
+Developer Notes:
+- When dropping a student, should we delete attendance information, or keep and just ignore?
+- Allow re-enroll - admin only
+
+********************************************************
+
+# On Hold Waiting For More Information
+
 ********************************************************
 
 ## TTM read and process CSV files of survey data (Priority Level: 1)
@@ -242,20 +260,6 @@ Currently waiting for new PDFs of current questionaires
 ********************************************************
 
 # Not yet started
-
-## Dropped students and attendance (Priority Level: 2)
-
-### Status: Not yet started
-
-### Notes:
-
-Once a student is marked as dropped, this student's attendance should be (x)ed out.
-Technical Notes: "Site should use the date dropped to eliminate or cross out attendance dates for this youth. These visibily crossed out dates should not be taken into any calculation. Administrative account should have the ability to change the ""date dropped"" date and doing this should."
-
-Developer Notes:
-- When dropping a student, should we delete attendance information, or keep and just ignore?
-- Allow re-enroll - admin only
-
 
 ********************************************************
 
