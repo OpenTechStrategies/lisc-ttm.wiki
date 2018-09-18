@@ -24,8 +24,8 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
       * [Assessment report dates](#assessment-report-dates)
-   * [In Progress](#in-progress)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
+   * [In Progress](#in-progress)
    * [On Hold Waiting For More Information](#on-hold-waiting-for-more-information)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
@@ -210,15 +210,15 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 ********************************************************
 
-# In Progress
-
 ## Sessions have their own activies
 
 [Issue #238 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/238)
 
-### Status: In Development
+### Status: Code Complete
 
 ********************************************************
+
+# In Progress
 
 # On Hold Waiting For More Information
 
