@@ -22,17 +22,17 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
       * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
       * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
-   * [In Progress](#in-progress)
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
+   * [In Progress](#in-progress)
    * [On Hold Waiting For More Information](#on-hold-waiting-for-more-information)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
-   * [Not yet started](#not-yet-started)
       * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
-      * [Assessment report dates - figure out where we were and put together a writeup](#assessment-report-dates---figure-out-where-we-were-and-put-together-a-writeup)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
       * [Change the format of survey reports (Priority Level: 2)](#change-the-format-of-survey-reports-priority-level-2)
+   * [Not yet started](#not-yet-started)
+      * [Assessment report dates - figure out where we were and put together a writeup](#assessment-report-dates---figure-out-where-we-were-and-put-together-a-writeup)
       * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
@@ -194,15 +194,15 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 ********************************************************
 
-# In Progress
-
 ## Dropped students and attendance (Priority Level: 2)
 
 [Issue #237 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/237)
 
-### Status: In development
+### Status: Code Complete
 
 ********************************************************
+
+# In Progress
 
 # On Hold Waiting For More Information
 
@@ -252,10 +252,6 @@ Currently waiting for new PDFs of current questionaires
 
 ********************************************************
 
-# Not yet started
-
-********************************************************
-
 ## Age automatically calculated (Priority Level: 3)
 
 ### Status: Not yet started
@@ -270,10 +266,6 @@ Developer Notes:
   - Enlace will come back to this one
 
 ********************************************************
-
-## Assessment report dates - figure out where we were and put together a writeup
-
-*******************************************************
 
 ## TTM read and process CSV files of attendance data (Priority Level: 1)
 
@@ -301,6 +293,14 @@ Survey reports should match the most up to date survey format
 Technical Notes: There is a missing question in the survey assessment reports and new survey structure will be relected here (PDF copies will be provided)
 
 ********************************************************
+
+# Not yet started
+
+********************************************************
+
+## Assessment report dates - figure out where we were and put together a writeup
+
+*******************************************************
 
 ## Change names of core words in UI (Priority Level: 2)
 
