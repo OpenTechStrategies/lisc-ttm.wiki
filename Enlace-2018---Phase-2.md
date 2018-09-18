@@ -8,7 +8,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Identify missing attendance in report (Priority Level: 1)](#identify-missing-attendance-in-report-priority-level-1)
       * [Fourth tier, Data entry point for survey responses (Priority Level: 1)](#fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
       * [Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)](#sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
-      * [Fix Adding New Institutions (Priority Level: 1)](#fix-adding-new-institutions-priority-level-1)
    * [Code Complete](#code-complete)
       * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
       * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
@@ -26,13 +25,15 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Assessment report dates](#assessment-report-dates)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
    * [In Progress](#in-progress)
+      * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
    * [On Hold Waiting For More Information](#on-hold-waiting-for-more-information)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
-      * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
       * [Change the format of survey reports (Priority Level: 2)](#change-the-format-of-survey-reports-priority-level-2)
    * [Not yet started](#not-yet-started)
       * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
+   * [Passed Enlace Review](#passed-enlace-review)
+      * [Fix Adding New Institutions (Priority Level: 1)](#fix-adding-new-institutions-priority-level-1)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
       * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
@@ -81,16 +82,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 [Issue #222 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/222)
 
 ### Status: In Staging
-
-********************************************************
-
-## Fix Adding New Institutions (Priority Level: 1)
-
-[Issue #223 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/223)
-
-### Status: In Staging
-
-# Code Complete
 
 ********************************************************
 
@@ -220,6 +211,24 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 # In Progress
 
+********************************************************
+
+## TTM read and process CSV files of attendance data (Priority Level: 1)
+
+[Issue #239 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/239)
+
+### Status: In Progress
+
+### Notes:
+
+The TTM Databbase should successfully read CSV containing attendance data. This information should then be able to be fed to the database with session and program correctly associated
+Technical Notes: CSV file will have session number and will autmoatically associate to program (entry point will be in program menu). CSV files will also have date and us database ID to associate youth
+
+Developer Notes:
+
+A lot of the questions will be answered when we do the survey data spreadsheet
+
+
 # On Hold Waiting For More Information
 
 ********************************************************
@@ -256,23 +265,6 @@ Currently waiting for new PDFs of current questionaires
 
 ********************************************************
 
-## TTM read and process CSV files of attendance data (Priority Level: 1)
-
-### Status: Waiting for "TTM read and process CSV files of survey data (Priority Level: 1)" above
-
-Once the previous CSV is finished, this should fall quickly
-
-### Notes:
-
-The TTM Databbase should successfully read CSV containing attendance data. This information should then be able to be fed to the database with session and program correctly associated
-Technical Notes: CSV file will have session number and will autmoatically associate to program (entry point will be in program menu). CSV files will also have date and us database ID to associate youth
-
-Developer Notes:
-
-A lot of the questions will be answered when we do the survey data spreadsheet
-
-********************************************************
-
 ## Change the format of survey reports (Priority Level: 2)
 
 ### Status: Waiting for [Issue #224](https://github.com/OpenTechStrategies/lisc-ttm/issues/224) above
@@ -287,6 +279,14 @@ Technical Notes: There is a missing question in the survey assessment reports an
 
 *******************************************************
 
+## Change program select in attendance report
+
+### Status: Not yet started
+
+Make it like the enrollment report.
+
+*******************************************************
+
 ## Change names of core words in UI (Priority Level: 2)
 
 ### Status: Not yet started
@@ -298,6 +298,22 @@ Change Session to Program, Institution to Organization, Program to "Program Site
 Developer Notes: The database is going to be more out of sync, so we should add an issue to track that the DB should get changed at some point as well.
 
 We should do this last so that there is less chance for merge conflicts in the case that we don't get it done.
+
+# Passed Enlace Review
+
+This is for things that have finished review in staging, but have not yet been code reviewed by OTS.
+
+********************************************************
+
+## Fix Adding New Institutions (Priority Level: 1)
+
+[Issue #223 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/223)
+
+### Status: Reviewed By Enlace
+
+# Code Complete
+
+*******************************************************
 
 # Finished
 
