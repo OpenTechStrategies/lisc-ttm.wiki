@@ -338,7 +338,7 @@ Technical Notes: In order to be duplicated, the impact date should fall within 6
 
 Obviated due to [Issue #221.](https://github.com/OpenTechStrategies/lisc-ttm/issues/221)
 
-### Status: No longer a project
+### Status: No longer needed
 
 ### Notes:
 The TTM database should have temporary accounts that can only fill out surveys. Youth and partners will use these accounts to have youth fill out survey questions at a computer.
