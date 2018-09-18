@@ -38,7 +38,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
       * [Demographics information shown in profile pages (Priority Level: 2)](#demographics-information-shown-in-profile-pages-priority-level-2)
       * [Impact survey association (Priority Level: 1)](#impact-survey-association-priority-level-1)
-      * [Fourth tier, temporary user accounts (Alternative is below) (Priority Level: 1)](#fourth-tier-temporary-user-accounts-alternative-is-below-priority-level-1)
+      * [Fourth tier, temporary user accounts (Priority Level: 1)](#fourth-tier-temporary-user-accounts-priority-level-1)
 
 # In Staging
 
@@ -334,7 +334,9 @@ Technical Notes: In order to be duplicated, the impact date should fall within 6
 
 ********************************************************
 
-## Fourth tier, temporary user accounts (Alternative is below) (Priority Level: 1)
+## Fourth tier, temporary user accounts (Priority Level: 1)
+
+Obviated due to [Issue #221.](https://github.com/OpenTechStrategies/lisc-ttm/issues/221)
 
 ### Status: No longer a project
 
