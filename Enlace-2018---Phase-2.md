@@ -29,13 +29,13 @@ This is a tracking document for the second phase of work commissioned by Enlace 
    * [On Hold Waiting For More Information](#on-hold-waiting-for-more-information)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
-      * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
       * [Change the format of survey reports (Priority Level: 2)](#change-the-format-of-survey-reports-priority-level-2)
    * [Not yet started](#not-yet-started)
       * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
+      * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
       * [Demographics information shown in profile pages (Priority Level: 2)](#demographics-information-shown-in-profile-pages-priority-level-2)
       * [Impact survey association (Priority Level: 1)](#impact-survey-association-priority-level-1)
       * [Fourth tier, temporary user accounts (Alternative is below) (Priority Level: 1)](#fourth-tier-temporary-user-accounts-alternative-is-below-priority-level-1)
@@ -256,21 +256,6 @@ Currently waiting for new PDFs of current questionaires
 
 ********************************************************
 
-## Age automatically calculated (Priority Level: 3)
-
-### Status: Not yet started
-
-### Notes:
-
-Using the youth's DOB and a date input we should be able to calculate/update the youths' age.
-Technical Notes: Administrative account should have a button where a date (either input or the sites own date) could be used to update age of the youth within the database.
-
-Developer Notes:
-- May be easier to just override the age when dob is available?
-  - Enlace will come back to this one
-
-********************************************************
-
 ## TTM read and process CSV files of attendance data (Priority Level: 1)
 
 ### Status: Waiting for "TTM read and process CSV files of survey data (Priority Level: 1)" above
@@ -355,4 +340,20 @@ Technical Notes: In order to be duplicated, the impact date should fall within 6
 
 ### Notes:
 The TTM database should have temporary accounts that can only fill out surveys. Youth and partners will use these accounts to have youth fill out survey questions at a computer.
+
+********************************************************
+
+## Age automatically calculated (Priority Level: 3)
+
+### Status: No longer a project
+
+### Notes:
+
+Using the youth's DOB and a date input we should be able to calculate/update the youths' age.
+Technical Notes: Administrative account should have a button where a date (either input or the sites own date) could be used to update age of the youth within the database.
+
+Developer Notes:
+- May be easier to just override the age when dob is available?
+  - Enlace will come back to this one
+
 Technical Notes: Creating user accounts that are temporary with limited access to the database. These accounts could either be removed or have passwords changed
