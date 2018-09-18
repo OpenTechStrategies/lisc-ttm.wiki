@@ -23,6 +23,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
       * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
+      * [Assessment report dates](#assessment-report-dates)
    * [In Progress](#in-progress)
    * [On Hold Waiting For More Information](#on-hold-waiting-for-more-information)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
@@ -32,7 +33,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
       * [Change the format of survey reports (Priority Level: 2)](#change-the-format-of-survey-reports-priority-level-2)
    * [Not yet started](#not-yet-started)
-      * [Assessment report dates - figure out where we were and put together a writeup](#assessment-report-dates---figure-out-where-we-were-and-put-together-a-writeup)
       * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
@@ -202,6 +202,14 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 ********************************************************
 
+## Assessment report dates
+
+[Issue #202 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/202)
+
+### Status: Code Complete
+
+********************************************************
+
 # In Progress
 
 # On Hold Waiting For More Information
@@ -295,10 +303,6 @@ Technical Notes: There is a missing question in the survey assessment reports an
 ********************************************************
 
 # Not yet started
-
-********************************************************
-
-## Assessment report dates - figure out where we were and put together a writeup
 
 *******************************************************
 
