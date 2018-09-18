@@ -212,6 +212,14 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 # In Progress
 
+## Sessions have their own activies
+
+[Issue #238 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/238)
+
+### Status: In Development
+
+********************************************************
+
 # On Hold Waiting For More Information
 
 ********************************************************
@@ -235,18 +243,6 @@ Initial question for you is how you want failures to be handled.  Options includ
 Enlace response:
 
 I feel having the whole process fail and give an error message is appropriate. A single person, maybe two, will be in charge of this data migration. As far as ensuring that information is not resubmitted maybe that could be another error message and failure. 
-
-********************************************************
-
-## Sessions have their own activies
-
-### Status: Waiting for Enlace Response
-
-### Notes:
-
-Same as [Issue #222](https://github.com/OpenTechStrategies/lisc-ttm/issues/222), but for Activies
-
-Question for enlace: For the Activities in the program, and moving them to the session.  I noticed that this data isn't actually used anywhere in the system outside of that screen when looking at program information.  I can make the change with no issue, but I wanted to double check that it would be useful if ttm doesn't actually display or use it anywhere.  
 
 ********************************************************
 
