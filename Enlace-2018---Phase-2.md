@@ -309,7 +309,7 @@ Empty for now
 
 ## Demographics information shown in profile pages (Priority Level: 2)
 
-Obviated due to [Issue #232 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/232)
+Obviated due to [Issue #232.](https://github.com/OpenTechStrategies/lisc-ttm/issues/232)
 
 ### Status: No longer needed
 
