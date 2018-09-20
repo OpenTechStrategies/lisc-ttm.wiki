@@ -24,8 +24,8 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
       * [Assessment report dates](#assessment-report-dates)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
-   * [In Progress](#in-progress)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
+   * [In Progress](#in-progress)
    * [On Hold Waiting For More Information](#on-hold-waiting-for-more-information)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
@@ -209,29 +209,19 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 ********************************************************
 
-# In Progress
-
-********************************************************
-
 ## TTM read and process CSV files of attendance data (Priority Level: 1)
 
 [Issue #239 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/239)
 
-### Status: In Progress
-
-### Notes:
-
-The TTM Databbase should successfully read CSV containing attendance data. This information should then be able to be fed to the database with session and program correctly associated
-Technical Notes: CSV file will have session number and will autmoatically associate to program (entry point will be in program menu). CSV files will also have date and us database ID to associate youth
-
-Developer Notes:
-
-A lot of the questions will be answered when we do the survey data spreadsheet
-
-
-# On Hold Waiting For More Information
+### Status: Code Complete
 
 ********************************************************
+
+# In Progress
+
+********************************************************
+
+# On Hold Waiting For More Information
 
 ## TTM read and process CSV files of survey data (Priority Level: 1)
 
