@@ -277,6 +277,18 @@ Make it like the enrollment report.
 
 *******************************************************
 
+## Investigate Slowness in Program Profile Page
+
+### Status: Not yet started
+
+### Notes:
+
+Programs like CYBC and Universidad Popular take too long to open.
+
+Technical Notes:
+
+There's a LOT of queries going on on this page, especially around attendance, and I think that can be trimmed down some.
+
 ## Change names of core words in UI (Priority Level: 2)
 
 ### Status: Not yet started
