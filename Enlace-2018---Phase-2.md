@@ -269,6 +269,14 @@ Technical Notes: There is a missing question in the survey assessment reports an
 
 *******************************************************
 
+## Remove survey duplication for new enrollees
+
+### Status: Not yet started
+
+Deemed as no longer needed, as was somewhat bug ridden and rarely used.
+
+*******************************************************
+
 ## Change program select in attendance report
 
 ### Status: Not yet started
