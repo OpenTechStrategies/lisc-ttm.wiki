@@ -151,7 +151,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ## Demographics within the intake export (Priority Level: 2)
 
-[Issue #224 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/224)
+[Issue #233 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/233)
 
 ### Status: Code Complete
 
