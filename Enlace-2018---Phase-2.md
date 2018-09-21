@@ -4,18 +4,14 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
    * [In Staging](#in-staging)
       * [Hiding past data (Priority Level: 1)](#hiding-past-data-priority-level-1)
-      * [Identify missing attendance in report (Priority Level: 1)](#identify-missing-attendance-in-report-priority-level-1)
       * [Fourth tier, Data entry point for survey responses (Priority Level: 1)](#fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
       * [Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)](#sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
-      * [Remove survey duplication for new enrollees](#remove-survey-duplication-for-new-enrollees)
       * [Change program select in attendance report](#change-program-select-in-attendance-report)
-   * [Code Complete](#code-complete)
       * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
       * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
       * [Locking down attendance for the previous month after the 15th of the month has passed](#locking-down-attendance-for-the-previous-month-after-the-15th-of-the-month-has-passed)
       * [Giving admins the ability to override all the above](#giving-admins-the-ability-to-override-all-the-above)
-      * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
-      * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
+   * [Code Complete](#code-complete)
       * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
       * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
@@ -35,8 +31,12 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Passed Enlace Review](#passed-enlace-review)
       * [Fix Adding New Institutions (Priority Level: 1)](#fix-adding-new-institutions-priority-level-1)
+      * [Identify missing attendance in report (Priority Level: 1)](#identify-missing-attendance-in-report-priority-level-1)
+      * [Remove survey duplication for new enrollees](#remove-survey-duplication-for-new-enrollees)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
+      * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
+      * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
       * [Intake association (Priority Level: 1)](#intake-association-priority-level-1)
       * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
       * [Demographics information shown in profile pages (Priority Level: 2)](#demographics-information-shown-in-profile-pages-priority-level-2)
@@ -50,14 +50,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 ## Hiding past data (Priority Level: 1)
 
 [Issue #218 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/218)
-
-### Status: In Staging
-
-********************************************************
-
-## Identify missing attendance in report (Priority Level: 1)
-
-[Issue #220 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/220)
 
 ### Status: In Staging
 
@@ -77,14 +69,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ### Status: In Staging
 
-********************************************************
-
-## Remove survey duplication for new enrollees
-
-[Issue #240 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/240)
-
-### Status: In Staging
-
 *******************************************************
 
 ## Change program select in attendance report
@@ -93,15 +77,13 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ### Status: In Staging
 
-*******************************************************
-
-# Code Complete
+********************************************************
 
 ## Force survey administer date to be within a given time window of current date
 
 [Issue #225 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/225)
 
-### Status: Code Complete
+### Status: In Staging
 
 ********************************************************
 
@@ -109,7 +91,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 [Issue #226 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/226)
 
-### Status: Code Complete
+### Status: In Staging
 
 ********************************************************
 
@@ -117,7 +99,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 [Issue #227 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/227)
 
-### Status: Code Complete
+### Status: In Staging
 
 ## Giving admins the ability to override all the above
 
@@ -125,25 +107,11 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 [Issue #228 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/228)
 
-### Status: Code Complete
+### Status: In Staging
 
-********************************************************
+*******************************************************
 
-## Displaying the date a survey was entered into the system
-
-[Issue #229 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/229)
-
-### Status: Code Complete
-
-********************************************************
-
-## Adding a date last modified in the system (and displaying it)
-
-[Issue #230 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/230)
-
-### Status: Code Complete
-
-********************************************************
+# Code Complete
 
 ## Change session name creation dialog (Priority Level: 2)
 
@@ -319,6 +287,22 @@ This is for things that have finished review in staging, but have not yet been c
 
 *******************************************************
 
+## Identify missing attendance in report (Priority Level: 1)
+
+[Issue #220 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/220)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Remove survey duplication for new enrollees
+
+[Issue #240 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/240)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
 # Finished
 
 Empty for now
@@ -387,3 +371,20 @@ Technical Notes: Creating user accounts that are temporary with limited access t
 [Issue #219 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/219)
 
 ### Status: No longer needed in project
+
+********************************************************
+## Displaying the date a survey was entered into the system
+
+[Issue #229 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/229)
+
+### Status: No longer needed in project
+
+********************************************************
+
+## Adding a date last modified in the system (and displaying it)
+
+[Issue #230 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/230)
+
+### Status: No longer needed in project
+
+********************************************************
