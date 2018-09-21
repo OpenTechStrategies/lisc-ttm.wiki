@@ -7,6 +7,8 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Identify missing attendance in report (Priority Level: 1)](#identify-missing-attendance-in-report-priority-level-1)
       * [Fourth tier, Data entry point for survey responses (Priority Level: 1)](#fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
       * [Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)](#sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
+      * [Remove survey duplication for new enrollees](#remove-survey-duplication-for-new-enrollees)
+      * [Change program select in attendance report](#change-program-select-in-attendance-report)
    * [Code Complete](#code-complete)
       * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
       * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
@@ -76,6 +78,24 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 ### Status: In Staging
 
 ********************************************************
+
+## Remove survey duplication for new enrollees
+
+[Issue #240 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/240)
+
+### Status: In Staging
+
+*******************************************************
+
+## Change program select in attendance report
+
+[Issue #241 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/241)
+
+### Status: In Staging
+
+*******************************************************
+
+# Code Complete
 
 ## Force survey administer date to be within a given time window of current date
 
@@ -261,22 +281,6 @@ Technical Notes: There is a missing question in the survey assessment reports an
 
 *******************************************************
 
-## Remove survey duplication for new enrollees
-
-### Status: Not yet started
-
-Deemed as no longer needed, as was somewhat bug ridden and rarely used.
-
-*******************************************************
-
-## Change program select in attendance report
-
-### Status: Not yet started
-
-Make it like the enrollment report.
-
-*******************************************************
-
 ## Investigate Slowness in Program Profile Page
 
 ### Status: Not yet started
@@ -312,8 +316,6 @@ This is for things that have finished review in staging, but have not yet been c
 [Issue #223 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/223)
 
 ### Status: Reviewed By Enlace
-
-# Code Complete
 
 *******************************************************
 
