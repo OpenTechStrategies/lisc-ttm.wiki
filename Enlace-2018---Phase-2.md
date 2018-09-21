@@ -4,7 +4,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
    * [In Staging](#in-staging)
       * [Hiding past data (Priority Level: 1)](#hiding-past-data-priority-level-1)
-      * [Intake association (Priority Level: 1)](#intake-association-priority-level-1)
       * [Identify missing attendance in report (Priority Level: 1)](#identify-missing-attendance-in-report-priority-level-1)
       * [Fourth tier, Data entry point for survey responses (Priority Level: 1)](#fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
       * [Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)](#sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
@@ -36,6 +35,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Fix Adding New Institutions (Priority Level: 1)](#fix-adding-new-institutions-priority-level-1)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
+      * [Intake association (Priority Level: 1)](#intake-association-priority-level-1)
       * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
       * [Demographics information shown in profile pages (Priority Level: 2)](#demographics-information-shown-in-profile-pages-priority-level-2)
       * [Impact survey association (Priority Level: 1)](#impact-survey-association-priority-level-1)
@@ -48,14 +48,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 ## Hiding past data (Priority Level: 1)
 
 [Issue #218 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/218)
-
-### Status: In Staging
-
-********************************************************
-
-## Intake association (Priority Level: 1)
-
-[Issue #219 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/219)
 
 ### Status: In Staging
 
@@ -385,3 +377,11 @@ Developer Notes:
   - Enlace will come back to this one
 
 Technical Notes: Creating user accounts that are temporary with limited access to the database. These accounts could either be removed or have passwords changed
+
+********************************************************
+
+## Intake association (Priority Level: 1)
+
+[Issue #219 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/219)
+
+### Status: No longer needed in project
