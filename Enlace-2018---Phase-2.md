@@ -3,14 +3,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 # Table of Contents
 
    * [In Staging](#in-staging)
-      * [Hiding past data (Priority Level: 1)](#hiding-past-data-priority-level-1)
-      * [Fourth tier, Data entry point for survey responses (Priority Level: 1)](#fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
-      * [Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)](#sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
-      * [Change program select in attendance report](#change-program-select-in-attendance-report)
-      * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
-      * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
-      * [Locking down attendance for the previous month after the 15th of the month has passed](#locking-down-attendance-for-the-previous-month-after-the-15th-of-the-month-has-passed)
-      * [Giving admins the ability to override all the above](#giving-admins-the-ability-to-override-all-the-above)
    * [Code Complete](#code-complete)
       * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
       * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
@@ -30,6 +22,14 @@ This is a tracking document for the second phase of work commissioned by Enlace 
    * [Not yet started](#not-yet-started)
       * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Passed Enlace Review](#passed-enlace-review)
+      * [Hiding past data (Priority Level: 1)](#hiding-past-data-priority-level-1)
+      * [Fourth tier, Data entry point for survey responses (Priority Level: 1)](#fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
+      * [Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)](#sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
+      * [Change program select in attendance report](#change-program-select-in-attendance-report)
+      * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
+      * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
+      * [Locking down attendance for the previous month after the 15th of the month has passed](#locking-down-attendance-for-the-previous-month-after-the-15th-of-the-month-has-passed)
+      * [Giving admins the ability to override all the above](#giving-admins-the-ability-to-override-all-the-above)
       * [Fix Adding New Institutions (Priority Level: 1)](#fix-adding-new-institutions-priority-level-1)
       * [Identify missing attendance in report (Priority Level: 1)](#identify-missing-attendance-in-report-priority-level-1)
       * [Remove survey duplication for new enrollees](#remove-survey-duplication-for-new-enrollees)
@@ -44,70 +44,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Fourth tier, temporary user accounts (Priority Level: 1)](#fourth-tier-temporary-user-accounts-priority-level-1)
 
 # In Staging
-
-*******************************************************
-
-## Hiding past data (Priority Level: 1)
-
-[Issue #218 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/218)
-
-### Status: In Staging
-
-********************************************************
-
-## Fourth tier, Data entry point for survey responses (Priority Level: 1)
-
-[Issue #221 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/221)
-
-### Status: In Staging
-
-********************************************************
-
-## Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)
-
-[Issue #222 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/222)
-
-### Status: In Staging
-
-*******************************************************
-
-## Change program select in attendance report
-
-[Issue #241 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/241)
-
-### Status: In Staging
-
-********************************************************
-
-## Force survey administer date to be within a given time window of current date
-
-[Issue #225 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/225)
-
-### Status: In Staging
-
-********************************************************
-
-## Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft
-
-[Issue #226 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/226)
-
-### Status: In Staging
-
-********************************************************
-
-## Locking down attendance for the previous month after the 15th of the month has passed
-
-[Issue #227 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/227)
-
-### Status: In Staging
-
-## Giving admins the ability to override all the above
-
-********************************************************
-
-[Issue #228 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/228)
-
-### Status: In Staging
 
 *******************************************************
 
@@ -290,6 +226,70 @@ This is for things that have finished review in staging, but have not yet been c
 ## Identify missing attendance in report (Priority Level: 1)
 
 [Issue #220 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/220)
+
+### Status: Reviewed By Enlace
+
+*******************************************************
+
+## Hiding past data (Priority Level: 1)
+
+[Issue #218 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/218)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Fourth tier, Data entry point for survey responses (Priority Level: 1)
+
+[Issue #221 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/221)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)
+
+[Issue #222 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/222)
+
+### Status: Reviewed By Enlace
+
+*******************************************************
+
+## Change program select in attendance report
+
+[Issue #241 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/241)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Force survey administer date to be within a given time window of current date
+
+[Issue #225 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/225)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft
+
+[Issue #226 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/226)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Locking down attendance for the previous month after the 15th of the month has passed
+
+[Issue #227 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/227)
+
+### Status: Reviewed By Enlace
+
+## Giving admins the ability to override all the above
+
+********************************************************
+
+[Issue #228 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/228)
 
 ### Status: Reviewed By Enlace
 
