@@ -3,18 +3,18 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 # Table of Contents
 
    * [In Staging](#in-staging)
-      * [Program profile page is slow when lots of sessions](#program-profile-page-is-slow-when-lots-of-sessions)
+      * [Add new demographics to participants](#add-new-demographics-to-participants)
+      * [Require new session information](#require-new-session-information)
+      * [Clean up survey data](#clean-up-survey-data)
       * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
-      * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
       * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
-      * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
-      * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
    * [Code Complete](#code-complete)
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
       * [Assessment report dates](#assessment-report-dates)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
+      * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
    * [In Progress](#in-progress)
    * [On Hold Waiting For More Information](#on-hold-waiting-for-more-information)
       * [TTM read and process CSV files of survey data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-survey-data-priority-level-1)
@@ -34,6 +34,9 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Fix Adding New Institutions (Priority Level: 1)](#fix-adding-new-institutions-priority-level-1)
       * [Identify missing attendance in report (Priority Level: 1)](#identify-missing-attendance-in-report-priority-level-1)
       * [Remove survey duplication for new enrollees](#remove-survey-duplication-for-new-enrollees)
+      * [Program profile page is slow when lots of sessions](#program-profile-page-is-slow-when-lots-of-sessions)
+      * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
+      * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
       * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
@@ -46,25 +49,33 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 # In Staging
 
-## Program profile page is slow when lots of sessions
+## Add new demographics to participants 
 
-[Issue #242 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/242)
-
-### Status: In Staging
-
-*******************************************************
-
-## Change session name creation dialog (Priority Level: 2)
-
-[Issue #231 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/231)
+[Issue #245 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/245)
 
 ### Status: In Staging
 
 ********************************************************
 
-## Move demographics to youth, out of intake survey
+## Require new session information
 
-[Issue #232 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/232)
+[Issue #244 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/244)
+
+### Status: In Staging
+
+********************************************************
+
+## Clean up survey data
+
+[Issue #243 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/243)
+
+### Status: In Staging
+
+********************************************************
+
+## Change session name creation dialog (Priority Level: 2)
+
+[Issue #231 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/231)
 
 ### Status: In Staging
 
@@ -90,23 +101,9 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 ********************************************************
 
-## Exports should contain date administered and date logged (Priority Level: 2)
-
-[Issue #235 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/235)
-
-### Status: In Staging
-
-********************************************************
-
-## Intake and Impact exports with added session and program information  (Priority Level: 2)
-
-[Issue #236 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/236)
-
-### Status: In Staging
-
-********************************************************
-
 # Code Complete
+
+********************************************************
 
 ## Dropped students and attendance (Priority Level: 2)
 
@@ -139,6 +136,12 @@ Because of how the queries are done, in that they re-query for the denominator e
 ### Status: Code Complete
 
 ********************************************************
+
+## Move demographics to youth, out of intake survey
+
+[Issue #232 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/232)
+
+### Status: Code Complete
 
 # In Progress
 
@@ -305,6 +308,30 @@ This is for things that have finished review in staging, but have not yet been c
 ## Remove survey duplication for new enrollees
 
 [Issue #240 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/240)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Program profile page is slow when lots of sessions
+
+[Issue #242 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/242)
+
+### Status: In Staging
+
+*******************************************************
+
+## Exports should contain date administered and date logged (Priority Level: 2)
+
+[Issue #235 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/235)
+
+### Status: In Staging
+
+********************************************************
+
+## Intake and Impact exports with added session and program information  (Priority Level: 2)
+
+[Issue #236 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/236)
 
 ### Status: Reviewed By Enlace
 
