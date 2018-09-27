@@ -3,14 +3,11 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 # Table of Contents
 
    * [In Staging](#in-staging)
-      * [Require new session information](#require-new-session-information)
-      * [Clean up survey data](#clean-up-survey-data)
-      * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
-   * [Code Complete](#code-complete)
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
       * [Assessment report dates](#assessment-report-dates)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
+   * [Code Complete](#code-complete)
       * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
    * [In Progress](#in-progress)
    * [On Hold Waiting For More Information](#on-hold-waiting-for-more-information)
@@ -32,6 +29,9 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Add new demographics to participants](#add-new-demographics-to-participants)
       * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
       * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
+      * [Require new session information](#require-new-session-information)
+      * [Clean up survey data](#clean-up-survey-data)
+      * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
    * [In Code Review By OTS](#in-code-review-by-ots)
       * [Hiding past data (Priority Level: 1)](#hiding-past-data-priority-level-1)
       * [Identify missing attendance in report (Priority Level: 1)](#identify-missing-attendance-in-report-priority-level-1)
@@ -50,43 +50,13 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 # In Staging
 
-## Require new session information
-
-[Issue #244 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/244)
-
-### Status: In Staging
-
-********************************************************
-
-## Clean up survey data
-
-[Issue #243 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/243)
-
-### Status: In Staging
-
-********************************************************
-
-## Number of surveys used for assessment report (Priority Level: 2)
-
-[Issue #234 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/234)
-
-### Status: In Staging
-
-### Notes:
-
-Because of how the queries are done, in that they re-query for the denominator each time a question is queried (to protect against the case where a full survey was not done, which is currently impossible in the totality of this system?), the easiest place to have this information is for each question. That makes the report somewhat repetitive, and upon client review, they may want another query at the beginning of the report rather than deeper in it.
-
-********************************************************
-
-# Code Complete
-
 ********************************************************
 
 ## Dropped students and attendance (Priority Level: 2)
 
 [Issue #237 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/237)
 
-### Status: Code Complete
+### Status: In Staging
 
 ********************************************************
 
@@ -94,7 +64,7 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 [Issue #202 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/202)
 
-### Status: Code Complete
+### Status: In Staging
 
 ********************************************************
 
@@ -102,7 +72,7 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 [Issue #238 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/238)
 
-### Status: Code Complete
+### Status: In Staging
 
 ********************************************************
 
@@ -110,7 +80,9 @@ Because of how the queries are done, in that they re-query for the denominator e
 
 [Issue #239 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/239)
 
-### Status: Code Complete
+### Status: In Staging
+
+# Code Complete
 
 ********************************************************
 
@@ -281,6 +253,34 @@ This is for things that have finished review in staging, but have not yet been c
 [Issue #233 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/233)
 
 ### Status: Reviewed By Enlace
+
+********************************************************
+
+## Require new session information
+
+[Issue #244 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/244)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Clean up survey data
+
+[Issue #243 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/243)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Number of surveys used for assessment report (Priority Level: 2)
+
+[Issue #234 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/234)
+
+### Status: Reviewed By Enlace
+
+### Notes:
+
+Because of how the queries are done, in that they re-query for the denominator each time a question is queried (to protect against the case where a full survey was not done, which is currently impossible in the totality of this system?), the easiest place to have this information is for each question. That makes the report somewhat repetitive, and upon client review, they may want another query at the beginning of the report rather than deeper in it.
 
 ********************************************************
 
