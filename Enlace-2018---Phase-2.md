@@ -3,11 +3,8 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 # Table of Contents
 
    * [In Staging](#in-staging)
-      * [Add new demographics to participants](#add-new-demographics-to-participants)
       * [Require new session information](#require-new-session-information)
       * [Clean up survey data](#clean-up-survey-data)
-      * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
-      * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
       * [Number of surveys used for assessment report (Priority Level: 2)](#number-of-surveys-used-for-assessment-report-priority-level-2)
    * [Code Complete](#code-complete)
       * [Dropped students and attendance (Priority Level: 2)](#dropped-students-and-attendance-priority-level-2)
@@ -23,39 +20,35 @@ This is a tracking document for the second phase of work commissioned by Enlace 
    * [Not yet started](#not-yet-started)
       * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Passed Enlace Review](#passed-enlace-review)
-      * [Hiding past data (Priority Level: 1)](#hiding-past-data-priority-level-1)
-      * [Fourth tier, Data entry point for survey responses (Priority Level: 1)](#fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
-      * [Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)](#sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
       * [Change program select in attendance report](#change-program-select-in-attendance-report)
       * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
       * [Removing the ability to edit completed surveys, and adding new functionality to save surveys as draft](#removing-the-ability-to-edit-completed-surveys-and-adding-new-functionality-to-save-surveys-as-draft)
       * [Locking down attendance for the previous month after the 15th of the month has passed](#locking-down-attendance-for-the-previous-month-after-the-15th-of-the-month-has-passed)
       * [Giving admins the ability to override all the above](#giving-admins-the-ability-to-override-all-the-above)
-      * [Fix Adding New Institutions (Priority Level: 1)](#fix-adding-new-institutions-priority-level-1)
-      * [Identify missing attendance in report (Priority Level: 1)](#identify-missing-attendance-in-report-priority-level-1)
       * [Remove survey duplication for new enrollees](#remove-survey-duplication-for-new-enrollees)
       * [Program profile page is slow when lots of sessions](#program-profile-page-is-slow-when-lots-of-sessions)
       * [Exports should contain date administered and date logged (Priority Level: 2)](#exports-should-contain-date-administered-and-date-logged-priority-level-2)
       * [Intake and Impact exports with added session and program information  (Priority Level: 2)](#intake-and-impact-exports-with-added-session-and-program-information--priority-level-2)
+      * [Add new demographics to participants](#add-new-demographics-to-participants)
+      * [Change session name creation dialog (Priority Level: 2)](#change-session-name-creation-dialog-priority-level-2)
+      * [Demographics within the intake export (Priority Level: 2)](#demographics-within-the-intake-export-priority-level-2)
+   * [In Code Review By OTS](#in-code-review-by-ots)
+      * [Hiding past data (Priority Level: 1)](#hiding-past-data-priority-level-1)
+      * [Identify missing attendance in report (Priority Level: 1)](#identify-missing-attendance-in-report-priority-level-1)
+      * [Fourth tier, Data entry point for survey responses (Priority Level: 1)](#fourth-tier-data-entry-point-for-survey-responses-priority-level-1)
+      * [Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)](#sessions-have-their-own-days-of-week-and-daily-start-and-end-hours-priority-level-1)
+      * [Fix Adding New Institutions (Priority Level: 1)](#fix-adding-new-institutions-priority-level-1)
    * [Finished](#finished)
    * [Removed from project list](#removed-from-project-list)
-      * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
-      * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
-      * [Intake association (Priority Level: 1)](#intake-association-priority-level-1)
-      * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
       * [Demographics information shown in profile pages (Priority Level: 2)](#demographics-information-shown-in-profile-pages-priority-level-2)
       * [Impact survey association (Priority Level: 1)](#impact-survey-association-priority-level-1)
       * [Fourth tier, temporary user accounts (Priority Level: 1)](#fourth-tier-temporary-user-accounts-priority-level-1)
+      * [Age automatically calculated (Priority Level: 3)](#age-automatically-calculated-priority-level-3)
+      * [Intake association (Priority Level: 1)](#intake-association-priority-level-1)
+      * [Displaying the date a survey was entered into the system](#displaying-the-date-a-survey-was-entered-into-the-system)
+      * [Adding a date last modified in the system (and displaying it)](#adding-a-date-last-modified-in-the-system-and-displaying-it)
 
 # In Staging
-
-## Add new demographics to participants 
-
-[Issue #245 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/245)
-
-### Status: In Staging
-
-********************************************************
 
 ## Require new session information
 
@@ -68,22 +61,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 ## Clean up survey data
 
 [Issue #243 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/243)
-
-### Status: In Staging
-
-********************************************************
-
-## Change session name creation dialog (Priority Level: 2)
-
-[Issue #231 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/231)
-
-### Status: In Staging
-
-********************************************************
-
-## Demographics within the intake export (Priority Level: 2)
-
-[Issue #233 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/233)
 
 ### Status: In Staging
 
@@ -193,20 +170,6 @@ Technical Notes: There is a missing question in the survey assessment reports an
 
 # Not yet started
 
-*******************************************************
-
-## Investigate Slowness in Program Profile Page
-
-### Status: Not yet started
-
-### Notes:
-
-Programs like CYBC and Universidad Popular take too long to open.
-
-Technical Notes:
-
-There's a LOT of queries going on on this page, especially around attendance, and I think that can be trimmed down some.
-
 ## Change names of core words in UI (Priority Level: 2)
 
 ### Status: Not yet started
@@ -222,46 +185,6 @@ We should do this last so that there is less chance for merge conflicts in the c
 # Passed Enlace Review
 
 This is for things that have finished review in staging, but have not yet been code reviewed by OTS.
-
-********************************************************
-
-## Fix Adding New Institutions (Priority Level: 1)
-
-[Issue #223 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/223)
-
-### Status: Reviewed By Enlace
-
-*******************************************************
-
-## Identify missing attendance in report (Priority Level: 1)
-
-[Issue #220 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/220)
-
-### Status: Reviewed By Enlace
-
-*******************************************************
-
-## Hiding past data (Priority Level: 1)
-
-[Issue #218 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/218)
-
-### Status: Reviewed By Enlace
-
-********************************************************
-
-## Fourth tier, Data entry point for survey responses (Priority Level: 1)
-
-[Issue #221 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/221)
-
-### Status: Reviewed By Enlace
-
-********************************************************
-
-## Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)
-
-[Issue #222 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/222)
-
-### Status: Reviewed By Enlace
 
 *******************************************************
 
@@ -317,7 +240,7 @@ This is for things that have finished review in staging, but have not yet been c
 
 [Issue #242 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/242)
 
-### Status: In Staging
+### Status: Reviewed By Enlace
 
 *******************************************************
 
@@ -325,7 +248,7 @@ This is for things that have finished review in staging, but have not yet been c
 
 [Issue #235 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/235)
 
-### Status: In Staging
+### Status: Reviewed By Enlace
 
 ********************************************************
 
@@ -337,13 +260,79 @@ This is for things that have finished review in staging, but have not yet been c
 
 ********************************************************
 
+## Add new demographics to participants 
+
+[Issue #245 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/245)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Change session name creation dialog (Priority Level: 2)
+
+[Issue #231 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/231)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+## Demographics within the intake export (Priority Level: 2)
+
+[Issue #233 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/233)
+
+### Status: Reviewed By Enlace
+
+********************************************************
+
+# In Code Review By OTS
+
+*******************************************************
+
+## Hiding past data (Priority Level: 1)
+
+[Issue #218 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/218)
+
+### Status: In Code Review
+
+*******************************************************
+
+## Identify missing attendance in report (Priority Level: 1)
+
+[Issue #220 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/220)
+
+### Status: In Code Review
+
+********************************************************
+
+## Fourth tier, Data entry point for survey responses (Priority Level: 1)
+
+[Issue #221 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/221)
+
+### Status: In Code Review
+
+********************************************************
+
+## Sessions have their own Days of week and Daily Start and End hours (Priority Level: 1)
+
+[Issue #222 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/222)
+
+### Status: In Code Review
+
+********************************************************
+
+## Fix Adding New Institutions (Priority Level: 1)
+
+[Issue #223 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/223)
+
+### Status: In Code Review
+
+********************************************************
+
 # Finished
 
 Empty for now
 
 # Removed from project list
-
-********************************************************
 
 ## Demographics information shown in profile pages (Priority Level: 2)
 
