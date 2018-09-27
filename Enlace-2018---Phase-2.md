@@ -292,7 +292,7 @@ This is for things that have finished review in staging, but have not yet been c
 
 [Issue #218 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/218)
 
-[PR #246 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/pulls/246)
+[PR #246 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/pull/246)
 
 ### Status: In Code Review
 
@@ -302,7 +302,7 @@ This is for things that have finished review in staging, but have not yet been c
 
 [Issue #220 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/220)
 
-[PR #247 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/pulls/247)
+[PR #247 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/pull/247)
 
 ### Status: In Code Review
 
@@ -312,7 +312,7 @@ This is for things that have finished review in staging, but have not yet been c
 
 [Issue #221 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/221)
 
-[PR #248 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/pulls/248)
+[PR #248 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/pull/248)
 
 ### Status: In Code Review
 
@@ -322,7 +322,7 @@ This is for things that have finished review in staging, but have not yet been c
 
 [Issue #222 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/222)
 
-[PR #249 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/pulls/249)
+[PR #249 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/pull/249)
 
 ### Status: In Code Review
 
@@ -332,7 +332,7 @@ This is for things that have finished review in staging, but have not yet been c
 
 [Issue #223 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/223)
 
-[PR #250 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/pulls/250)
+[PR #250 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/pull/250)
 
 ### Status: In Code Review
 
