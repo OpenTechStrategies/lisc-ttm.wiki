@@ -8,6 +8,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Sessions have their own activies](#sessions-have-their-own-activies)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
       * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
+      * [Remove Unused Demographics](#remove-unused-demographics)
    * [Code Complete](#code-complete)
       * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
    * [In Progress](#in-progress)
@@ -87,6 +88,14 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 ## Change names of core words in UI (Priority Level: 2)
 
 [Issue #252 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/252)
+
+### Status: In Staging
+
+********************************************************
+
+## Remove Unused Demographics
+
+[Issue #253 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/253)
 
 ### Status: In Staging
 
