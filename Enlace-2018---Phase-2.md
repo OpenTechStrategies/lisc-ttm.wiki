@@ -7,6 +7,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Assessment report dates](#assessment-report-dates)
       * [Sessions have their own activies](#sessions-have-their-own-activies)
       * [TTM read and process CSV files of attendance data (Priority Level: 1)](#ttm-read-and-process-csv-files-of-attendance-data-priority-level-1)
+      * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Code Complete](#code-complete)
       * [Move demographics to youth, out of intake survey](#move-demographics-to-youth-out-of-intake-survey)
    * [In Progress](#in-progress)
@@ -15,7 +16,6 @@ This is a tracking document for the second phase of work commissioned by Enlace 
       * [Change the format of survey forms (Priority Level: 1)](#change-the-format-of-survey-forms-priority-level-1)
       * [Change the format of survey reports (Priority Level: 2)](#change-the-format-of-survey-reports-priority-level-2)
    * [Not yet started](#not-yet-started)
-      * [Change names of core words in UI (Priority Level: 2)](#change-names-of-core-words-in-ui-priority-level-2)
    * [Passed Enlace Review](#passed-enlace-review)
       * [Change program select in attendance report](#change-program-select-in-attendance-report)
       * [Force survey administer date to be within a given time window of current date](#force-survey-administer-date-to-be-within-a-given-time-window-of-current-date)
@@ -82,6 +82,14 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ### Status: In Staging
 
+********************************************************
+
+## Change names of core words in UI (Priority Level: 2)
+
+[Issue #251 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/251)
+
+### Status: In Staging
+
 # Code Complete
 
 ********************************************************
@@ -141,18 +149,6 @@ Technical Notes: There is a missing question in the survey assessment reports an
 ********************************************************
 
 # Not yet started
-
-## Change names of core words in UI (Priority Level: 2)
-
-### Status: Not yet started
-
-### Notes:
-
-Change Session to Program, Institution to Organization, Program to "Program Site/Org"
-
-Developer Notes: The database is going to be more out of sync, so we should add an issue to track that the DB should get changed at some point as well.
-
-We should do this last so that there is less chance for merge conflicts in the case that we don't get it done.
 
 # Passed Enlace Review
 
