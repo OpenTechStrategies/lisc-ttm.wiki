@@ -86,7 +86,7 @@ This is a tracking document for the second phase of work commissioned by Enlace 
 
 ## Change names of core words in UI (Priority Level: 2)
 
-[Issue #251 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/251)
+[Issue #252 for tracking.](https://github.com/OpenTechStrategies/lisc-ttm/issues/252)
 
 ### Status: In Staging
 
